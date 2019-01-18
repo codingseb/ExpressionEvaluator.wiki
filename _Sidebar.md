@@ -9,3 +9,6 @@
   * [Standard functions](./Variables-and-Functions#standard-functions)
   * [On the fly variables and functions evaluation](./Variables-and-Functions#on-the-fly-variables-and-functions-evaluation)
   * [Fluid Prefixing](./Variables-and-Functions#go-fluid-with-a-simple-methods-prefixing-convention)
+* [C# Types Management](./C%23-Types-Management)
+  * [Primary types](./C%23-Types-Management#primary-types)
+  * [Assemblies, Namespaces and types](./C%23-Types-Management#assemblies-namespaces-and-types)
