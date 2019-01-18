@@ -4,7 +4,7 @@ Welcome to the ExpressionEvaluator Documentation Homepage !
 
 If it's your first time here begin with :
 
-##TODO Add link to Getting Started here
+## TODO Add link to Getting Started here
 
 Otherwise here is the table of content :
 ## TODO Add table of content
