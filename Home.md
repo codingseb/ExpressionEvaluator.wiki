@@ -6,5 +6,4 @@ If it's your first time here begin with :
 
 [Getting Started](./Getting-Started)
 
-Otherwise here is the table of content :
-## TODO Add table of content
+Otherwise look to the table of content.
