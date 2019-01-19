@@ -3,6 +3,8 @@
 * [Getting Started](./Getting-Started)
   * [Installation](./Getting-Started#Installation)
   * [Basic C# usage](./Getting-Started#basic-c-usage)
+    * [Simple expressions](./Getting-Started#simple-expressions)
+    * [Simple expressions](./Getting-Started#small-scripts)
 * [Variables and Functions](./Variables-and-Functions)
   * [Standard constants](./Variables-and-Functions#standard-constants-variables)
   * [Custom variables](./Variables-and-Functions#custom-variables)
@@ -13,7 +15,6 @@
   * [Standard Operators](./Operators-and-Keywords#standard-operators)
   * [Assignation operators](./Operators-and-Keywords#assignation-operators)
   * [Scripts keywords](./Operators-and-Keywords#scripts-keywords)
-  *
 * [C# Types Management](./C%23-Types-Management)
   * [Primary types](./C%23-Types-Management#primary-types)
   * [Assemblies, Namespaces and types](./C%23-Types-Management#assemblies-namespaces-and-types)
