@@ -55,3 +55,20 @@ You can also add a specific type :
 ```C#
 evaluator.Types.Add(typeof(MyClass));
 ```
+
+# Inline namespaces
+From version 1.3.2.0 You can also write a the namespace directly inline before the name of the class you want to use. And this as soon as the corresponding assembly is referenced in ```evaluator.Assemblies```.
+
+```c#
+doc = new System.Xml.XmlDocument();
+```
+```c#
+url = $"https://www.google.ch/search?q={System.Net.WebUtility.UrlEncode("test of request with url encode() ?\")}"
+```
+
+*Remark : Inline namespace are useful because it give access to a lot of things without the need to add all namespaces to the `evaluator.Namespaces` list.  
+But it is also a lot of slower to execute than the `evaluator.Namespaces` way. And depending on how you use ExpressionEvaluator can lead to security issues. So if you need more perfs prefer `evaluator.Namespaces` and if you don't want this functionality you can disable it :*
+
+```C#
+evaluator.OptionInlineNamespacesEvaluationActive = false;
+```
