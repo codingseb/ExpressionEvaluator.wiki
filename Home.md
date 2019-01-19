@@ -25,5 +25,6 @@ Otherwise look to the table of content below or in the panel at the right of eac
 * [C# Types Management](./C%23-Types-Management)
   * [Primary types](./C%23-Types-Management#primary-types)
   * [Assemblies, Namespaces and types](./C%23-Types-Management#assemblies-namespaces-and-types)
+  * [Inline namespaces](./C%23-Types-Management#inline-namespaces)
 * [ExpandoObject](./ExpandoObject)
 * [Code Comments management](./code-comments-management)
