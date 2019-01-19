@@ -4,7 +4,7 @@
   * [Installation](./Getting-Started#Installation)
   * [Basic C# usage](./Getting-Started#basic-c-usage)
     * [Simple expressions](./Getting-Started#simple-expressions)
-    * [Simple expressions](./Getting-Started#small-scripts)
+    * [Small scripts](./Getting-Started#small-scripts)
 * [Variables and Functions](./Variables-and-Functions)
   * [Standard constants](./Variables-and-Functions#standard-constants-variables)
   * [Custom variables](./Variables-and-Functions#custom-variables)
