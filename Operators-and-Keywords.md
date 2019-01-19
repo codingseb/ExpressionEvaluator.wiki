@@ -102,14 +102,16 @@ for(i = 0; i < 10; i++)
 ...
 ```
 # Scripts
+
+
+# Scripts keywords
+
 In addition to simple expression evaluation you can also evaluate [small scripts](./Getting-Started#small-scripts) with the method :
 ```C#
 //object ScriptEvaluate(string script)
 evaluator.ScriptEvaluate(script);
 ```
 Scripts are just a serie of expressions to evaluate separated with a ; character and leaded by severals additionals keywords.
-
-# Scripts keywords
 
 Currently the following scripts keywords are supported
 
