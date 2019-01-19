@@ -18,3 +18,5 @@
 * [C# Types Management](./C%23-Types-Management)
   * [Primary types](./C%23-Types-Management#primary-types)
   * [Assemblies, Namespaces and types](./C%23-Types-Management#assemblies-namespaces-and-types)
+* [ExpandoObject](./expando-object)
+* [Code Comments management](./code-comments-management)
