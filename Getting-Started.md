@@ -120,17 +120,24 @@ Test
 "Hello,Test,What".Split(ArrayOfType(typeof(char), ','))[2]
 What
 
-"Hello,Test,What".Split(new char[] {','}).Length;
+"Hello,Test,What".Split(new char[] {','}).Length
 3
 
-"Hello,Test,What".Split(new char[] {','})[0];
+"Hello,Test,What".Split(new char[] {','})[0]
 Hello
 
-"Hello,Test,What".Split(new char[] {','})[1];
+"Hello,Test,What".Split(new char[] {','})[1]
 Test
 
-"Hello,Test,What".Split(new char[] {','})[2];
+"Hello,Test,What".Split(new char[] {','})[2]
 What
+
+new System.Xml.XmlDocument().FluidLoadXml("<root><element id='MyElement'>Xml Content</element></root>").SelectSingleNode("//element[@id='MyElement']").InnerXml;
+Xml Content
+
+// if System.Net Assembly is referenced in your project.
+$"https://www.google.ch/search?q={System.Net.WebUtility.UrlEncode("request with url encode() ?")}"
+https://www.google.ch/search?q=request+with+url+encode()+%3F
 ```
 
 ## Small scripts
