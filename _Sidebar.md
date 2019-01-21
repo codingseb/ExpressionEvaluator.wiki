@@ -20,4 +20,4 @@
   * [Assemblies, Namespaces and types](./C%23-Types-Management#assemblies-namespaces-and-types)
   * [Inline namespaces](./C%23-Types-Management#inline-namespaces)
 * [ExpandoObject](./ExpandoObject)
-* [Code Comments management](./code-comments-management)
+* [Code Comments management](./code-comments-management.md)
