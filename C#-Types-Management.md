@@ -63,7 +63,7 @@ From version 1.3.2.0 You can also write a the namespace directly inline before t
 doc = new System.Xml.XmlDocument();
 ```
 ```c#
-url = $"https://www.google.ch/search?q={System.Net.WebUtility.UrlEncode("test of request with url encode() ?\")}"
+url = $"https://www.google.com/search?q={System.Net.WebUtility.UrlEncode("test of request with url encode() ?\")}"
 ```
 
 *Remark : Inline namespace are useful because it give access to a lot of things without the need to add all namespaces to the `evaluator.Namespaces` list.  
