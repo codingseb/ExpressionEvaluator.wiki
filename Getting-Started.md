@@ -123,13 +123,13 @@ What
 "Hello,Test,What".Split(new char[] {','}).Length;
 3
 
-"Hello,Test,What".Split(new char[] {','})[0]
+"Hello,Test,What".Split(new char[] {','})[0];
 Hello
 
-"Hello,Test,What".Split(new char[] {','})[1]
+"Hello,Test,What".Split(new char[] {','})[1];
 Test
 
-"Hello,Test,What".Split(new char[] {','})[2]
+"Hello,Test,What".Split(new char[] {','})[2];
 What
 ```
 
