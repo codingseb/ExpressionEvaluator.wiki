@@ -67,7 +67,7 @@ url = $"https://www.google.ch/search?q={System.Net.WebUtility.UrlEncode("test of
 ```
 
 *Remark : Inline namespace are useful because it give access to a lot of things without the need to add all namespaces to the `evaluator.Namespaces` list.  
-But it is also a lot slower to execute than the `evaluator.Namespaces` way in the case of static access. And depending on how you use ExpressionEvaluator can lead to security issues. So if you need more perfs prefer `evaluator.Namespaces` and if you don't want this functionality you can disable it :*
+But it is also a lot slower to execute than the `evaluator.Namespaces` way in the case of static access. And depending on how you use ExpressionEvaluator it can also lead to security issues. So if you need more perfs prefer `evaluator.Namespaces` and if you don't want this functionality you can disable it :*
 
 ```C#
 evaluator.OptionInlineNamespacesEvaluationActive = false;
