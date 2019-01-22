@@ -42,7 +42,7 @@ By default the following list of namespaces are available :
 
 You can extend or reduce this list :
 
-```C#
+```c#
 ExpressionEvaluator evaluator = new ExpressionEvaluator();
 evaluator.Namespaces.Add(namespace);
 evaluator.Namespaces.Remove(namespaceToRemove);
@@ -52,8 +52,16 @@ All types defined in these namespaces are accessibles.
 
 You can also add a specific type :
 
-```C#
+```c#
 evaluator.Types.Add(typeof(MyClass));
+```
+
+# Block the access of a some type
+
+If you want to block the access of some types (for security reasons for example). You can add the type to block to the `TypesToBlock` list.
+
+```c#
+evaluator.TypesToBlock.Add(typeof(MyCriticalClass));
 ```
 
 # Inline namespaces

@@ -1,0 +1,435 @@
+ExpressionEvaluator has a set of options that can modify the way the evaluator works. Here is the list :
+
+# OptionCaseSensitiveEvaluationActive
+
+**Type** : `Boolean`  
+**Default value** : `true`
+
+**When true** :
+The code evaluation is case sensitive : 
+
+*Example* : 
+```c#
+// Works not
+abs(-1) + SIN(3 * pi) - cOS(2 * pI)
+// Must be written as this
+Abs(-1) + Sin(3 * Pi) - Cos(2 * Pi)
+```
+
+**When false** :
+The code evaluation is case insensitive : 
+
+*Example* : 
+```c#
+// Works
+abs(-1) + SIN(3 * pi) - cOS(2 * pI)
+```
+
+# OptionFluidPrefixingActive
+
+**Type** : `Boolean`  
+**Default value** : `true`
+
+**When true** :
+Allow to prefix void methods with `Fluid` or `Fluent` : 
+
+*Example* : 
+```c#
+// Works return 3
+List("hello", "bye").FluidAdd("test").Count
+```
+
+**When false** :
+Disable the functionality :
+
+*Example* : 
+```c#
+// Generate an exception
+List("hello", "bye").FluidAdd("test").Count
+```
+
+**See**
+[Go fluid with a simple methods prefixing convention](./Variables-and-Functions#go-fluid-with-a-simple-methods-prefixing-convention)
+
+# OptionInlineNamespacesEvaluationActive
+**Type** : `Boolean`  
+**Default value** : `true`
+
+**When true** :
+Allow to use [inline namespaces](./C%23-Types-Management#inline-namespaces) before type (class). you can use it :
+
+* with new for object creation
+* for casting type
+* for static call on a class
+* for any reference to a type or class for which the namespace is not defined in `evaluator.Namespaces`.
+
+**When false** :
+Disable this functionality. So only the namespaces declared in `evaluator.Namespaces` are available.
+
+**See**
+[Inline namespaces](./C%23-Types-Management#inline-namespaces)
+
+# OptionNewFunctionEvaluationActive
+**Type** : `Boolean`  
+**Default value** : `true`
+
+**When true** :
+Allow to create objects with the standard [`new()` function](./Variables-and-Functions#standard-functions) : 
+
+*Example* : 
+```c#
+// Works
+new(typeof(MyObject))
+```
+
+**When false** :
+`new` as a standard function is forbidden
+
+*Example* : 
+```c#
+// Generate an exception
+new(typeof(MyObject))
+```
+
+# OptionNewKeywordEvaluationActive
+**Type** : `Boolean`  
+**Default value** : `true`
+
+**When true** :
+Allow to create objects with the [`new` keyword](./Operators-and-Keywords#standard-operators) : 
+
+*Example* : 
+```c#
+// Works
+new MyObject()
+```
+
+**When false** :
+`new` as a keyword is forbidden
+
+*Example* : 
+```c#
+// Generate an exception
+new MyObject()
+```
+
+# OptionStaticMethodsCallActive
+**Type** : `Boolean`  
+**Default value** : `true`
+
+**When true** :
+Allow to call static methods on classes.
+
+*Example* : 
+```c#
+// Works
+string.Format("Hello {0}", name)
+```
+
+**When false** :
+Calling static methods is forbidden
+
+*Example* : 
+```c#
+// Generate an exception
+string.Format("Hello {0}", name)
+```
+
+# OptionStaticProperiesGetActive
+**Type** : `Boolean`  
+**Default value** : `true`
+
+**When true** :
+Allow to get the value of a static property on classes.
+
+*Example* : 
+```c#
+// Works
+string.Empty
+```
+
+**When false** :
+Getting the value of a static property is forbidden.
+
+*Example* : 
+```c#
+// Generate an exception
+string.Empty
+```
+
+# OptionInstanceMethodsCallActive
+**Type** : `Boolean`  
+**Default value** : `true`
+
+**When true** :
+Allow to call methods on objects.
+
+*Example* : 
+```c#
+// Works
+myvar.ToString()
+```
+
+**When false** :
+Calling instance methods is forbidden.
+
+*Example* : 
+```c#
+// Generate an exception
+myvar.ToString()
+```
+
+# OptionInstanceProperiesGetActive
+**Type** : `Boolean`  
+**Default value** : `true`
+
+**When true** :
+Allow to get the value a property on objects.
+
+*Example* : 
+```c#
+// Works
+myStringVar.Length
+```
+
+**When false** :
+Getting the value of an instance property is forbidden.
+
+*Example* : 
+```c#
+// Generate an exception
+myStringVar.Length
+```
+
+# OptionIndexingActive
+**Type** : `Boolean`  
+**Default value** : `true`
+
+**When true** :
+Allow to get the value at a specific index of indexed object (Array, List, Dictionnary ...)
+
+*Example* : 
+```c#
+// Works
+myArray[2]
+myDictionnary["key"]
+```
+
+**When false** :
+Indexing is forbidden.
+
+*Example* : 
+```c#
+// Generate exceptions
+myArray[2]
+myDictionnary["key"]
+```
+
+# OptionStringEvaluationActive
+**Type** : `Boolean`  
+**Default value** : `true`
+
+**When true** :
+Allow double quotes to evaluate string values ("", $"", @"")
+
+*Example* : 
+```c#
+// Works
+"Hello"
+$"Hello {name}"
+@"C:\Windows"
+```
+
+**When false** :
+string values are not evaluated
+
+*Example* : 
+```c#
+// Generate exceptions
+"Hello"
+$"Hello {name}"
+@"C:\Windows"
+```
+
+# OptionCharEvaluationActive
+**Type** : `Boolean`  
+**Default value** : `true`
+
+**When true** :
+Allow single quotes to evaluate string values ('')
+
+*Example* : 
+```c#
+// Works
+'a'
+'\n'
+','
+```
+
+**When false** :
+char values are not evaluated
+
+*Example* : 
+```c#
+// Generate exceptions
+'a'
+'\n'
+','
+```
+
+# OptionEvaluateFunctionActive
+**Type** : `Boolean`  
+**Default value** : `true`
+
+**When true** :
+Allow to use the function Evaluate in an expression
+
+*Example* : 
+```c#
+// Works
+Evaluate("1+2")
+```
+
+**When false** :
+The Evaluate function is blocked.
+If set to false for security (also ensure that ExpressionEvaluator type is in [TypesToBlock](./C%23-Types-Management#Block-access-of-a-some-type)  list)
+
+*Example* : 
+```c#
+// Generate exceptions
+Evaluate("1+2")
+```
+
+# OptionVariableAssignationActive
+**Type** : `Boolean`  
+**Default value** : `true`
+
+**When true** :
+Allow to assign a value to a variable in the Variable disctionary with (=, +=, -=, *=, /=, %=, &=, |=, ^=, <<=, >>=, ++ or --)
+
+*Example* : 
+```c#
+// Works
+text = "Hello"
+i++
+```
+
+**When false** :
+Block the assignation of variables
+
+*Example* : 
+```c#
+// Generate exceptions
+text = "Hello"
+i++
+```
+
+# OptionPropertyOrFieldSetActive
+**Type** : `Boolean`  
+**Default value** : `true`
+
+**When true** :
+Allow to set/modify a property or a field value with (=, +=, -=, *=, /=, %=, &=, |=, ^=, <<=, >>=, ++ or --)
+
+*Example* : 
+```c#
+// Works
+myObject.Text = "Hello"
+```
+
+**When false** :
+Block the assignation of fields and properties
+
+*Example* : 
+```c#
+// Generate exceptions
+myObject.Text = "Hello"
+```
+
+# OptionIndexingAssignationActive
+**Type** : `Boolean`  
+**Default value** : `true`
+
+**When true** :
+Allow to assign a indexed element like Collections, List, Arrays and Dictionaries with (=, +=, -=, *=, /=, %=, &=, |=, ^=, <<=, >>=, ++ or --)
+
+*Example* : 
+```c#
+// Works
+myArray[2] = "Hello"
+myDictionnary["key"]++;
+```
+
+**When false** :
+Block the assignation of indexed element
+
+*Example* : 
+```c#
+// Generate exceptions
+myArray[2] = "Hello"
+myDictionnary["key"]++;
+```
+
+# OptionScriptEvaluateFunctionActive
+**Type** : `Boolean`  
+**Default value** : `true`
+
+**When true** :
+Allow to use the function ScriptEvaluate in an expression
+
+*Example* : 
+```c#
+// Works
+ScriptEvaluate("value = 1+2;\r\nif(value > 2)\r\nreturn \"OK\";\r\nelse\r\nreturn \"NOK\";")
+```
+
+**When false** :
+The ScriptEvaluate function is blocked.
+If set to false for security (also ensure that ExpressionEvaluator type is in [TypesToBlock]((./C%23-Types-Management#Block-access-of-a-some-type) list)
+
+*Example* : 
+```c#
+// Generate exceptions
+ScriptEvaluate("value = 1+2;\r\nif(value > 2)\r\nreturn \"OK\";\r\nelse\r\nreturn \"NOK\";")
+```
+
+# OptionOnNoReturnKeywordFoundInScriptAction
+**Type** : `OptionOnNoReturnKeywordFoundInScriptAction`  
+**Default value** : `ReturnAutomaticallyLastEvaluatedExpression`
+
+Set How to react when the keyword return is not found in a script. when using [ScriptEvaluate method](./Getting-Started#small-scripts)
+
+**When ReturnAutomaticallyLastEvaluatedExpression** :
+Return the last evaluated expression.
+
+*Example* : 
+```c#
+// For script :
+x = 1;
+y = 2;
+x+y;
+// return 3
+```
+
+**When ReturnNull** :
+Return `null`
+
+*Example* : 
+```c#
+// For script :
+x = 1;
+y = 2;
+x+y;
+// return null
+```
+
+**When ThrowSyntaxException** :
+Generate an exception
+
+*Example* : 
+```c#
+// This script generate an exception :
+x = 1;
+y = 2;
+x+y;
+```
