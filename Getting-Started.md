@@ -132,7 +132,7 @@ Test
 "Hello,Test,What".Split(new char[] {','})[2]
 What
 
-new System.Xml.XmlDocument().FluidLoadXml("<root><element id='MyElement'>Xml Content</element></root>").SelectSingleNode("//element[@id='MyElement']").InnerXml;
+new System.Xml.XmlDocument().FluidLoadXml("<root><element id='MyElement'>Xml Content</element></root>").SelectSingleNode("//element[@id='MyElement']").InnerXml
 Xml Content
 
 // if System.Net Assembly is referenced in your project.
