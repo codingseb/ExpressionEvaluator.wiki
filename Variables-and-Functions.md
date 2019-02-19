@@ -82,7 +82,7 @@ The following functions are internally defined. (Most of these are [System.Math 
 |**[IEEERemainder](https://msdn.microsoft.com/en-us/library/system.math.ieeeremainder(v=vs.110).aspx)**(double x, double y)|Return a double value that is the remainder resulting from the division of x by y|`IEEERemainder(9, 8)`|`1d`|
 |**in**(object valueToFind, object obj1, object obj2...)|Return a boolean value that indicate if the first argument is found in the other arguments|`in(8, 4, 2, 8)`|`true`|
 |**List**(object obj1, object obj2 ,...)|Return a List (System.Collections.Generic.List<object>) of all given arguments|`List(1, "Hello", true)`|`new List<object>(){1, "Hello", true}`|
-|**ListOfType**(Type typeOfTheList, object obj1, object oj2, ...)|Return a List of the specified type|`ListOfType(typeof(string), "Text1","Text2")`|`new List<string>{"Text1", "Text2"}`
+|**ListOfType**(Type typeOfTheList, object obj1, object oj2, ...)|Return a List of the specified type|`ListOfType(typeof(string), "Text1","Text2")`|`new List<string>{"Text1", "Text2"}`|
 |**[Log](https://msdn.microsoft.com/en-us/library/system.math.log(v=vs.110).aspx)**(double a, double base)|Return a double value that is the logarithm of a in the specified base|`Log(64d, 2d)`|`6d`|
 |**[Log10](https://msdn.microsoft.com/en-us/library/system.math.log10(v=vs.110).aspx)**(double a)|Return a double value that is the base 10 logarithm of a specified a|`Log10(1000d)`|`3d`|
 |**Max**(double nb1, double nb2 ,...)|Return a double value that is the maximum value of all given arguments|`Max(1d, 2.5d, -4d)`|`2.5d`|
