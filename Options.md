@@ -48,8 +48,32 @@ Disable the functionality :
 List("hello", "bye").FluidAdd("test").Count
 ```
 
-**See**
-[Go fluid with a simple methods prefixing convention](./Variables-and-Functions#go-fluid-with-a-simple-methods-prefixing-convention)
+# OptionNumberParsingDecimalSeparator
+
+**Type** : `string`  
+**Default value** : `"."`
+
+Allow to change the decimal separator of numbers when parsing expressions.
+
+*Warning if using comma change also OptionFunctionArgumentsSeparator and OptionInitializersSeparator otherwise it will create conflicts*
+
+# OptionFunctionArgumentsSeparator
+
+**Type** : `string`  
+**Default value** : `","`
+
+Allow to change the separator of functions arguments.
+
+*Warning must to be changed if OptionNumberParsingDecimalSeparator = "," otherwise it will create conflicts*
+
+# OptionInitializersSeparator
+
+**Type** : `string`  
+**Default value** : `","`
+
+Allow to change the separator of Object and collections Initialization between { and } after the keyword new.
+
+*Warning must to be changed if OptionNumberParsingDecimalSeparator = "," otherwise it will create conflicts*
 
 # OptionInlineNamespacesEvaluationActive
 **Type** : `Boolean`  
