@@ -55,7 +55,8 @@ List("hello", "bye").FluidAdd("test").Count
 
 Allow to change the decimal separator of numbers when parsing expressions.
 
-*Warning if using comma change also OptionFunctionArgumentsSeparator and OptionInitializersSeparator otherwise it will create conflicts*
+*Warning if using comma change also OptionFunctionArgumentsSeparator and OptionInitializersSeparator otherwise it will create conflicts*  
+*Available from version 1.3.4.0*
 
 # OptionFunctionArgumentsSeparator
 
@@ -64,7 +65,8 @@ Allow to change the decimal separator of numbers when parsing expressions.
 
 Allow to change the separator of functions arguments.
 
-*Warning must to be changed if OptionNumberParsingDecimalSeparator = "," otherwise it will create conflicts*
+*Warning must to be changed if OptionNumberParsingDecimalSeparator = "," otherwise it will create conflicts*  
+*Available from version 1.3.4.0*
 
 # OptionInitializersSeparator
 
@@ -73,7 +75,8 @@ Allow to change the separator of functions arguments.
 
 Allow to change the separator of Object and collections Initialization between { and } after the keyword new.
 
-*Warning must to be changed if OptionNumberParsingDecimalSeparator = "," otherwise it will create conflicts*
+*Warning must to be changed if OptionNumberParsingDecimalSeparator = "," otherwise it will create conflicts*  
+*Available from version 1.3.4.0*
 
 # OptionInlineNamespacesEvaluationActive
 **Type** : `Boolean`  
