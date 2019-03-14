@@ -48,8 +48,69 @@ Disable the functionality :
 List("hello", "bye").FluidAdd("test").Count
 ```
 
-**See**
-[Go fluid with a simple methods prefixing convention](./Variables-and-Functions#go-fluid-with-a-simple-methods-prefixing-convention)
+# CultureInfoForNumberParsing
+**Type** : `CultureInfo`  
+**Default value** : `CultureInfo.CultureInvariant.Clone()`
+
+The culture used to evaluate numbers.
+
+*Remark : Synchronized with [OptionNumberParsingDecimalSeparator](#OptionNumberParsingDecimalSeparator) and [OptionNumberParsingThousandSeparator](#OptionNumberParsingThousandSeparator).  
+So always set a full CultureInfo object and do not change `CultureInfoForNumberParsing.NumberFormat.NumberDecimalSeparator` and `CultureInfoForNumberParsing.NumberFormat.NumberGroupSeparator` properties directly.*  
+
+*Warning if using comma in separators change also OptionFunctionArgumentsSeparator and OptionInitializersSeparator otherwise it will create conflicts*
+*Warning it's your responsability to avoid conflicts with operators or other syntax stuff.*  
+
+*Available from version 1.3.4.0*
+
+# OptionNumberParsingDecimalSeparator
+
+**Type** : `string`  
+**Default value** : `"."`
+
+Allow to change the decimal separator of numbers when parsing expressions.
+
+*Remark : Modify [CultureInfoForNumberParsing](#CultureInfoForNumberParsing)*
+
+*Warning you use comma change also [OptionFunctionArgumentsSeparator](#OptionFunctionArgumentsSeparator) and [OptionInitializersSeparator](#OptionInitializersSeparator) otherwise it will create conflicts*  
+*Warning it's your responsability to avoid conflicts with operators or other syntax stuff.* 
+
+*Available from version 1.3.4.0*
+
+# OptionNumberParsingThousandSeparator
+
+**Type** : `string`  
+**Default value** : `string.Empty`
+
+Allow to change the thousand separator of numbers when parsing expressions.
+
+*Warning if you use comma change also [OptionFunctionArgumentsSeparator](#OptionFunctionArgumentsSeparator) and [OptionInitializersSeparator](#OptionInitializersSeparator) otherwise it will create conflicts*  
+*Warning it's your responsability to avoid conflicts with operators or other syntax stuff.* 
+
+*Available from version 1.3.4.0*
+
+# OptionFunctionArgumentsSeparator
+
+**Type** : `string`  
+**Default value** : `","`
+
+Allow to change the separator of functions arguments.
+
+*Warning must to be changed if [OptionNumberParsingDecimalSeparator](#OptionNumberParsingDecimalSeparator) or [OptionNumberParsingThousandSeparator](#OptionNumberParsingThousandSeparator) are set to "," otherwise it will create conflicts*  
+*Warning it's your responsability to avoid conflicts with operators or other syntax stuff.*  
+
+*Available from version 1.3.4.0*
+
+# OptionInitializersSeparator
+
+**Type** : `string`  
+**Default value** : `","`
+
+Allow to change the separator of Object and collections Initialization between { and } after the keyword new.
+
+*Warning must to be changed if [OptionNumberParsingDecimalSeparator](#OptionNumberParsingDecimalSeparator) or [OptionNumberParsingThousandSeparator](#OptionNumberParsingThousandSeparator) are set to "," otherwise it will create conflicts*  
+*Warning it's your responsability to avoid conflicts with operators or other syntax stuff.*   
+
+*Available from version 1.3.4.0*
 
 # OptionInlineNamespacesEvaluationActive
 **Type** : `Boolean`  
