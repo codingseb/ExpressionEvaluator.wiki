@@ -25,30 +25,33 @@ The code evaluation is case insensitive :
 abs(-1) + SIN(3 * pi) - cOS(2 * pI)
 ```
 
-# OptionFluidPrefixingActive
+# OptionForceIntegerNumbersEvaluationsAsDoubleByDefault
 
 **Type** : `Boolean`  
-**Default value** : `true`
+**Default value** : `false`
 
 **When true** :
-Allow to prefix void methods with `Fluid` or `Fluent` : 
+All numbers without decimal evaluations will be done as double : 
 
 *Example* : 
 ```c#
-// Works return 3
-List("hello", "bye").FluidAdd("test").Count
+// Equals 0.2
+10 / 50
 ```
 
 **When false** :
-Disable the functionality :
+Integers values without decimal and suffixes will be evaluate as int as in C# : 
 
 *Example* : 
 ```c#
-// Generate an exception
-List("hello", "bye").FluidAdd("test").Count
-```
+// Equals 0
+10 / 50
+```  
+
+*Available from version 1.3.5.0*
 
 # CultureInfoForNumberParsing
+
 **Type** : `CultureInfo`  
 **Default value** : `CultureInfo.CultureInvariant.Clone()`
 
@@ -115,6 +118,29 @@ Allow to change the separator of Object and collections Initialization between {
 # OptionInlineNamespacesEvaluationActive
 **Type** : `Boolean`  
 **Default value** : `true`
+
+# OptionFluidPrefixingActive
+
+**Type** : `Boolean`  
+**Default value** : `true`
+
+**When true** :
+Allow to prefix void methods with `Fluid` or `Fluent` : 
+
+*Example* : 
+```c#
+// Works return 3
+List("hello", "bye").FluidAdd("test").Count
+```
+
+**When false** :
+Disable the functionality :
+
+*Example* : 
+```c#
+// Generate an exception
+List("hello", "bye").FluidAdd("test").Count
+```
 
 **When true** :
 Allow to use [inline namespaces](./C%23-Types-Management#inline-namespaces) before type (class). you can use it :

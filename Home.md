@@ -33,6 +33,7 @@ Otherwise look to the table of content below or in the panel at the right of eac
   * [CultureInfoForNumberParsing](./Options#CultureInfoForNumberParsing) 
   * [OptionCaseSensitiveEvaluationActive](./Options#OptionCaseSensitiveEvaluationActive) 
   * [OptionFluidPrefixingActive](./Options#OptionFluidPrefixingActive) 
+  * [OptionForceIntegerNumbersEvaluationsAsDoubleByDefault](./Options#OptionForceIntegerNumbersEvaluationsAsDoubleByDefault)
   * [OptionNumberParsingDecimalSeparator](./Options#OptionNumberParsingDecimalSeparator) 
   * [OptionNumberParsingThousandSeparator](./Options#OptionNumberParsingThousandSeparator) 
   * [OptionFunctionArgumentsSeparator](./Options#OptionFunctionArgumentsSeparator) 

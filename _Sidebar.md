@@ -26,6 +26,7 @@
   * [CultureInfoForNumberParsing](./Options#CultureInfoForNumberParsing) 
   * [OptionCaseSensitiveEvaluationActive](./Options#OptionCaseSensitiveEvaluationActive) 
   * [OptionFluidPrefixingActive](./Options#OptionFluidPrefixingActive) 
+  * [OptionForceIntegerNumbersEvaluationsAsDoubleByDefault](./Options#OptionForceIntegerNumbersEvaluationsAsDoubleByDefault)
   * [OptionNumberParsingDecimalSeparator](./Options#OptionNumberParsingDecimalSeparator) 
   * [OptionNumberParsingThousandSeparator](./Options#OptionNumberParsingThousandSeparator) 
   * [OptionFunctionArgumentsSeparator](./Options#OptionFunctionArgumentsSeparator) 
