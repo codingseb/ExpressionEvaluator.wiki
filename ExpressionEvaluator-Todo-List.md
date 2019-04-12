@@ -21,7 +21,7 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
 - [ ] Manage `params` methods args
 - [ ] Subscribe to event
 - [ ] Manage `switch case`
-### Optimization doing things better
+### Optimization and/or doing things better
 - [ ] Manage inline namespaces faster
   - [ ] Add some options for cached resolution of namespaces and types for better perfs.
 - [ ] Better variables management
