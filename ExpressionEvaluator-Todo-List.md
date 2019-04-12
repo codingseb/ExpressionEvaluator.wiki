@@ -1,7 +1,7 @@
-Here is just a small todo list (real stuff to do and ideas, maybe some will never be done)
+ExpressionEvaluator can do some fun things, but it could do more.
+Here is just a small list of ideas and todo stuff (maybe some will never be done, But it's a place to keep track of ideas)
 
 ### More customization
-- [ ] On the fly parsing (with current expression,ref position and the stack)
 - [ ] Custom operators (see [#27](../issues/27))
   - [ ] On the fly operators
   - [ ] Operators Dictionary easy customisation 
@@ -10,7 +10,8 @@ Here is just a small todo list (real stuff to do and ideas, maybe some will neve
   - [ ] Flexible length of the operators
   - [ ] Types : multiple operands vs Single operands (Maybe start with only 2 operands operators)
   - [ ] Take care of operators precedences (priorities)
-- [ ] Add generic types in var and func events
+- [ ] Add generic types in var and func events (A list of types when using `<>`
+- [ ] On the fly parsing (event with current expression,ref parsing position and the stack)
 ### More C# like thing support
 - [ ] Manage Tuples
 - [ ] Add `nameof` keyword
@@ -30,6 +31,7 @@ Here is just a small todo list (real stuff to do and ideas, maybe some will neve
 - [ ] Find a way to manage extentions methods without the need to declaring the static type and withoutbeeing too slow
 ### Other
 - [ ] Return a `Func<>` or an `Action<>`
+- [ ] Validate code before evaluate
 
 ***
 
