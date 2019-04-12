@@ -10,7 +10,7 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
   - [ ] Flexible length of the operators
   - [ ] Types : multiple operands vs Single operands (Maybe start with only 2 operands operators)
   - [ ] Take care of operators precedences (priorities)
-- [ ] Add generic types in var and func events (A list of types when using `<>`
+- [ ] Add generic types in `VariableEvaluationEventArg` and `FunctionEvaluationEventArg` for on the fly evaluations (A list of types when using `<>`)
 - [ ] On the fly parsing (event with current expression,ref parsing position and the stack)
 ### More C# like thing support
 - [ ] Manage Tuples
