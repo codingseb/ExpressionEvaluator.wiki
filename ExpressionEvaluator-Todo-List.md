@@ -5,7 +5,7 @@ Here is just a small todo list (real stuff to do and ideas, maybe some will neve
 - [ ] Custom operators (see [#27](../issues/27))
   - [ ] On the fly operators
   - [ ] Operators Dictionary easy customisation 
-  - [ ] Add a way to allow aliases for existing operators like Or, And
+  - [ ] Add a way to allow aliases for existing operators like `Or, And`
   - [ ] Add a way to add some custom operators and corresponding implementations
   - [ ] Flexible length of the operators
   - [ ] Types : multiple operands vs Single operands (Maybe start with only 2 operands operators)
@@ -13,13 +13,13 @@ Here is just a small todo list (real stuff to do and ideas, maybe some will neve
 - [ ] Add generic types in var and func events
 ### More C# like thing support
 - [ ] Manage Tuples
-- [ ] Add nameof keyword
-- [ ] Manage ref method args
-- [ ] Manage in method args
-- [ ] Manage out method args
-- [ ] Manage params methods args
+- [ ] Add `nameof` keyword
+- [ ] Manage `ref` method args
+- [ ] Manage `in` method args
+- [ ] Manage `out` method args
+- [ ] Manage `params` methods args
 - [ ] Subscribe to event
-- [ ] Manage switch case
+- [ ] Manage `switch case`
 ### Optimization doing things better
 - [ ] Manage inline namespaces faster
   - [ ] Add some options for cached resolution of namespaces and types for better perfs.
@@ -29,21 +29,39 @@ Here is just a small todo list (real stuff to do and ideas, maybe some will neve
   - [ ] variables scoped to blocks
 - [ ] Find a way to manage extentions methods without the need to declaring the static type and withoutbeeing too slow
 ### Other
-- [ ] Return a Func or an Action
+- [ ] Return a `Func<>` or an `Action<>`
 
 ***
 
 ### Done
-- [x] *Manage structs*
-- [x] *Option to force integer eval as decimal types*
-- [x] *Manage number decimalnseparator and functions arguments separators*
-- [x] *Manage sizeof keyword*
-- [x] *Binary numbers*
-- [x] *Hexadecimal numbers*
-- [x] *++ and -- as prefix operators*
-- [x] *++ and -- as prefix operators*
-- [x] *++ and -- as prefix operators*
-- [x] *++ and -- as prefix operators*
-- [x] *++ and -- as prefix operators*
-- [x] *++ and -- as prefix operators*
-- [x] *++ and -- as prefix operators*
+- [x] ~~Manage structs assignation~~
+- [x] ~~Option to force integer eval as double~~
+- [x] ~~Manage numbers decimal separator and functions arguments separators~~
+- [x] ~~Manage `sizeof` keyword~~
+- [x] ~~Binary numbers~~
+- [x] ~~Hexadecimal numbers~~
+- [x] ~~`++` and `--` as prefix operators~~
+- [x] ~~Dictionary initializers~~
+- [x] ~~Collection initializers~~
+- [x] ~~Objects initializers~~
+- [x] ~~`throw` and `try catch` exception~~
+- [x] ~~Manage `ExpendoObject`~~
+- [x] ~~Manage calling of Action and Func delegates~~
+- [x] ~~Manage `++` and `--` for indexing~~
+- [x] ~~Manage assignation to indexer~~
+- [x] ~~Manage `do while`~~
+- [x] ~~Properties set assignation~~
+- [x] ~~Manage `foreach`~~
+- [x] ~~Manage `continue` keyword~~
+- [x] ~~Manage `break` keyword~~
+- [x] ~~Manage blocks in lambda body~~
+- [x] ~~Manage `return` keyword~~
+- [x] ~~Manage comments `//` and `/* */`~~
+- [x] ~~Manage `Evaluate<type>(calc)`~~
+- [x] ~~Manage chars~~
+- [x] ~~On the fly properties and methods evaluation~~
+- [x] ~~Manage Generic functions and types with `<>`~~
+- [x] ~~Manage `?:? operator~~
+- [x] ~~Manage `new` Keyword~~
+- [x] ~~Manage multi line mode with `;? and `=` `++`...~~
+- [x] ~~Manage blocks like `if for while`...~~
