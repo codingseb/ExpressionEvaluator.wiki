@@ -30,6 +30,7 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
   - [ ] variables scoped to blocks
 - [ ] Find a way to manage extentions methods without the need to declaring the static type and withoutbeeing too slow
 - [ ] Line and (position) in script exceptions
+- [ ] More self explained exceptions
 ### Other
 - [ ] Return a `Func<>` or an `Action<>`
 - [ ] Validate code before evaluate
