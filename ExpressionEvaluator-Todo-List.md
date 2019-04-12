@@ -1,5 +1,5 @@
 ExpressionEvaluator can already do some fun things, but it could do more.
-Here is just a small list of ideas and todo stuff (maybe some will never be done, But it's a place to keep track of ideas). It's a kind not dated roadmap.
+Here is just a small list of ideas and todo stuff (maybe some will never be done, But it's a place to keep track of ideas). It's a kind of not dated roadmap.
 
 ### More customization
 - [ ] Custom operators (see [#27](../issues/27))
