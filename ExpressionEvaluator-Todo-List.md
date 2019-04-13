@@ -67,7 +67,7 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
 - [x] ~~Manage chars~~
 - [x] ~~On the fly properties and methods evaluation~~
 - [x] ~~Manage Generic functions and types with `<>`~~
-- [x] ~~Manage `?:? operator~~
+- [x] ~~Manage `?:` operator~~
 - [x] ~~Manage `new` Keyword~~
 - [x] ~~Manage multi line mode with `;? and `=` `++`...~~
 - [x] ~~Manage blocks like `if for while`...~~
