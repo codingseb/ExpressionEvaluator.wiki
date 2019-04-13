@@ -12,7 +12,7 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
   - [ ] Take care of operators precedences (priorities)
 - [ ] Add generic types in `VariableEvaluationEventArg` and `FunctionEvaluationEventArg` for on the fly evaluations (A list of types when using `<>`)
 - [ ] On the fly parsing (event with current expression,ref parsing position and the stack)
-### More C# like thing support
+### More C# like things support
 - [ ] Manage Tuples
 - [ ] Add `nameof` keyword
 - [ ] Manage `ref` method args
@@ -22,7 +22,9 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
 - [ ] Subscribe to event
 - [ ] Manage `switch case`
 ### Optimization and/or doing things better
-- [ ] Manage inline namespaces faster
+- [ ] Speed up evaluations
+  - [ ] Caching things and consider using expression tree or other intermediate format.
+  - [ ] Manage inline namespaces faster
   - [ ] Add some options for cached resolution of namespaces and types for better perfs.
 - [ ] Better variables management
   - [ ] Typed variables or optionally use `var` keyword
