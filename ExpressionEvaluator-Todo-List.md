@@ -23,7 +23,7 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
 - [ ] Manage `switch case`
 ### Optimization and/or doing things better
 - [ ] Speed up evaluations
-  - [ ] Caching things and consider using expression tree or other intermediate format.
+  - [ ] Caching things and consider using expression tree or other intermediate format. ([See](https://github.com/codingseb/ExpressionEvaluator/commit/9c4f2c610b8f194eccb543a3f9415883742a0153#r33166390))
   - [ ] Manage inline namespaces faster
   - [ ] Add some options for cached resolution of namespaces and types for better perfs.
 - [ ] Better variables management
