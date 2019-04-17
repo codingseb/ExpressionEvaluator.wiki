@@ -25,7 +25,9 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
 - [ ] Speed up evaluations
   - [ ] Caching things and consider using expression tree or other intermediate format. ([See](https://github.com/codingseb/ExpressionEvaluator/commit/9c4f2c610b8f194eccb543a3f9415883742a0153#r33166390))
   - [ ] Manage inline namespaces faster
-  - [ ] Add some options for cached resolution of namespaces and types for better perfs.
+  - [ ] Option for caching namespace resolution
+  - [ ] Option for caching type resolution
+  - [ ] Manage object creation faster (Actually use Activator.CreateInstance very flexible but very slow) 
 - [ ] Better variables management
   - [ ] Typed variables or optionally use `var` keyword
   - [ ] declare struct and valuetypes without new keyword
