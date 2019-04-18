@@ -104,18 +104,56 @@ The following functions are internally defined. (Most of these are [System.Math 
 
 # On the fly variables and functions evaluation
 In addition to custom variables, you can add variables and/or functions with on the fly evaluation.
-2 C# events are provided that are fired when variables or functions are not found as standard ones in evaluation time.
+4 C# events are provided for that are fired when variables or functions are not found as standard ones in evaluation time.
+
+**2 events are fired before all evaluations of variables, fields, properties and functions and methods.**
+**These two events can be canceled so no further evaluations are done. They are always fired**
+
+**2 events are fired after all evaluation of variables, fields, properties and functions and methods.**
+**These two events are only fired if no others evaluations succeed.**
+**It avoid conflicts but it has also some performance drawback**
+
+*Before version 1.4.0.0 it had only 2 events (EvaluateVariable and EvaluateFunction) evaluated before but not cancelable*
 
 *Remark : Can be use to define or redefine on object instances methods or properties*
 ```C#
 ExpressionEvaluator evaluator = new ExpressionEvaluator();
-evaluator.EvaluateVariable += ExpressionEvaluator_EvaluateVariable;
-evaluator.EvaluateFunction += ExpressionEvaluator_EvaluateFunction;
+// always evaluated before other var and func evaluations 
+evaluator.PreEvaluateVariable += Evaluator_PreEvaluateVariable;
+evaluator.PreEvaluateFunction += Evaluator_PreEvaluateFunction;
+
+// evaluated if no existing var or func exists
+evaluator.EvaluateVariable += Evaluator_EvaluateVariable;
+evaluator.EvaluateFunction += Evaluator_EvaluateFunction;
 //...
 
-private void ExpressionEvaluator_EvaluateVariable(object sender, VariableEvaluationEventArg e)
+private static void Evaluator_PreEvaluateVariable(object sender, VariablePreEvaluationEventArg e)
 {
-    if(e.Name.ToLower().Equals("myvar"))
+    if (e.Name.Equals("myvar1"))
+    {
+        e.Value = 5;
+    }
+    else if(e.Name.StartsWith("P"))
+    {
+        e.CancelEvaluation = true;
+    }
+}
+
+private static void Evaluator_PreEvaluateFunction(object sender, FunctionPreEvaluationEventArg e)
+{
+    if(e.Name.Equals("Test") && e.Args.Count == 1)
+    {
+        e.Value = $"It is a test for {e.EvaluateArg(0)}";
+    }
+    else if(e.Name.StartsWith("A"))
+    {
+        e.CancelEvaluation = true;
+    }
+}
+
+private void Evaluator_EvaluateVariable(object sender, VariableEvaluationEventArg e)
+{
+    if(e.Name.ToLower().Equals("myvar2"))
     {
         e.Value = 8;
     }
@@ -123,9 +161,14 @@ private void ExpressionEvaluator_EvaluateVariable(object sender, VariableEvaluat
     {
         e.Value = intValue * 2;
     }
+    else if (e.Name.Equals("GenericAssembly") && e.HasGenericTypes)
+    {
+        // e.EvaluateGenericTypes() return a Type[]
+        e.Value = e.EvaluateGenericTypes()[0].Assembly.GetName().Name;
+    }
 }
 
-private void ExpressionEvaluator_EvaluateFunction(object sender, FunctionEvaluationEventArg e)
+private void Evaluator_EvaluateFunction(object sender, FunctionEvaluationEventArg e)
 {
     if(e.Name.ToLower().Equals("sayhello") && e.Args.Count == 1)
     {
@@ -135,10 +178,27 @@ private void ExpressionEvaluator_EvaluateFunction(object sender, FunctionEvaluat
     {
         e.Value = intValue + (int)e.EvaluateArg(0);
     }
+    else if(e.Name.Equals("GenericNamespace") && e.HasGenericTypes)
+    {
+        // e.EvaluateGenericTypes() return a Type[]
+        e.Value = e.EvaluateGenericTypes()[0].Namespace;
+    }
 }
 ```
 ```
-myVar + 2
+myvar1 + 2
+7
+
+Pi
+throw an exception (Pi not found)
+
+Test(5)
+It is a test for 5
+
+Abs(-3)
+throw an exception (Abs not found)
+
+myVar2 + 2
 10
 
 SayHello("Bob")
@@ -149,6 +209,12 @@ Hello Bob
 
 3.Add(2)
 5
+
+GenericNamespace<List<string>>()
+System.Collections.Generic
+
+GenericAssembly<string>
+mscorlib
 ```
 
 # Go fluid with a simple methods prefixing convention
