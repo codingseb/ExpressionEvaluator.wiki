@@ -12,7 +12,7 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
   - [ ] Take care of operators precedences (priorities)
 - [ ] Add generic types in `VariableEvaluationEventArg` and `FunctionEvaluationEventArg` for on the fly evaluations (A list of types when using `<>`)
 - [ ] On the fly parsing (event with current expression,ref parsing position and the stack)
-### More C# like thing support
+### More C# like things support
 - [ ] Manage Tuples
 - [ ] Add `nameof` keyword
 - [ ] Manage `ref` method args
@@ -22,8 +22,12 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
 - [ ] Subscribe to event
 - [ ] Manage `switch case`
 ### Optimization and/or doing things better
-- [ ] Manage inline namespaces faster
-  - [ ] Add some options for cached resolution of namespaces and types for better perfs.
+- [ ] Speed up evaluations
+  - [ ] Caching things and consider using expression tree or other intermediate format. ([See](https://github.com/codingseb/ExpressionEvaluator/commit/9c4f2c610b8f194eccb543a3f9415883742a0153#r33166390))
+  - [ ] Manage inline namespaces faster
+  - [ ] Option for caching namespace resolution
+  - [ ] Option for caching type resolution
+  - [ ] Manage object creation faster (Actually use Activator.CreateInstance very flexible but very slow) 
 - [ ] Better variables management
   - [ ] Typed variables or optionally use `var` keyword
   - [ ] declare struct and valuetypes without new keyword
@@ -65,7 +69,7 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
 - [x] ~~Manage chars~~
 - [x] ~~On the fly properties and methods evaluation~~
 - [x] ~~Manage Generic functions and types with `<>`~~
-- [x] ~~Manage `?:? operator~~
+- [x] ~~Manage `?:` operator~~
 - [x] ~~Manage `new` Keyword~~
 - [x] ~~Manage multi line mode with `;? and `=` `++`...~~
 - [x] ~~Manage blocks like `if for while`...~~
