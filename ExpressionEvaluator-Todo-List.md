@@ -12,7 +12,7 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
   - [ ] Take care of operators precedences (priorities)
 - [ ] Add generic types in `VariableEvaluationEventArg` and `FunctionEvaluationEventArg` for on the fly evaluations (A list of types when using `<>`)
 - [ ] On the fly static methods and/or property
-- [ ] Better onthe fly events priorities management with other evaluations (By adding 2 Pre events)
+- [ ] Better onthe fly events priorities management with other evaluations (By adding 2 Pre events See [#35](../issues/35))
 - [ ] On the fly parsing (event with current expression,ref parsing position and the stack)
 ### More C# like things support
 - [ ] Manage Tuples
