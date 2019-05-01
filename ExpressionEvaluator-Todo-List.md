@@ -33,7 +33,7 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
   - [ ] Manage object creation faster (Actually use Activator.CreateInstance very flexible but very slow) 
 - [ ] Better variables management
   - [ ] Typed variables
-  - [ ] declare struct and valuetypes without new keyword
+  - [ ] Declare struct and valuetypes without new keyword
   - [ ] Scope variables to code blocks
 - [ ] Find a way to manage extentions methods without the need to declaring the static type and withoutbeeing too slow
 - [ ] Line and (position) in script exceptions
