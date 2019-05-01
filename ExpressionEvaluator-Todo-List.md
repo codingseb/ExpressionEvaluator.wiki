@@ -32,7 +32,7 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
   - [ ] Option for caching type resolution
   - [ ] Manage object creation faster (Actually use Activator.CreateInstance very flexible but very slow) 
 - [ ] Better variables management
-  - [ ] Typed variables or optionally use `var` keyword
+  - [ ] Typed variables
   - [ ] declare struct and valuetypes without new keyword
   - [ ] variables scoped to blocks
 - [ ] Find a way to manage extentions methods without the need to declaring the static type and withoutbeeing too slow
