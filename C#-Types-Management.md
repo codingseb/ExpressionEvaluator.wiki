@@ -56,7 +56,7 @@ You can also add a specific type :
 evaluator.Types.Add(typeof(MyClass));
 ```
 
-# Block the access of a some type
+# Block the access of some types
 
 If you want to block the access of some types (for security reasons for example). You can add the type to block to the `TypesToBlock` list.
 
