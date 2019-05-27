@@ -218,7 +218,7 @@ mscorlib
 ```
 
 # Go fluid with a simple methods prefixing convention
-Since ExpressionEvaluator evaluate one expression at a time. 
+When using single expression evaluation.
 There are cases where we need to use void methods in a fluid syntax manner.
 
 You only need to prefix the method name with "Fluid" or "Fluent"
