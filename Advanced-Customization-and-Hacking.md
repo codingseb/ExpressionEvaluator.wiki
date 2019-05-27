@@ -10,6 +10,8 @@ This section show some of these hacks.
 *Also be aware that these stuff will be more sensitive to future versions changes of ExpressionEvaluator than the other parts of this wiki*
 
 # Redefine existing operators
+*For left only, right only and 2 operands operators. (For more advanced stuff look how to redefine parsing process)*  
+
 **Inherits ExpressionEvaluator**
 ```C#
 
@@ -68,6 +70,8 @@ throw an exception
 No exaustive examples `condition ? expIfTrue : expIfFalse`, `(Type)variableToCast` or `nullVariable ?? other variable`*
 
 # Add your own operators
+*For left only, right only and 2 operands operators. (For more advanced stuff look how to redefine parsing process)*  
+
 **Inherits ExpressionOperator to define new operators**
 ```C#
 public class XExpressionOperator : ExpressionOperator
