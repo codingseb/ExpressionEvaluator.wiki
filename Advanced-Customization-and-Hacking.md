@@ -205,7 +205,7 @@ public class XExpressionEvaluator : ExpressionEvaluator
                 {
                     stack.Clear();
 
-                    stack.Push(input.Replace((string)Evaluate(restOfExpression.Substring(1, j - 1)), (string)Evaluate(restOfExpression.Substring(j + 1))));
+                    stack.Push(input.Replace(Evaluate<string>(restOfExpression.Substring(1, j - 1)), Evaluate<string>(restOfExpression.Substring(j + 1))));
 
                     i = expression.Length;
 
