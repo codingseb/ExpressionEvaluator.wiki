@@ -56,5 +56,6 @@ Otherwise look to the table of content below or in the panel at the right of eac
   * [OptionOnNoReturnKeywordFoundInScriptAction](./Options#OptionOnNoReturnKeywordFoundInScriptAction) 
 * [Advanced Customization and Hacking](./Advanced-Customization-and-Hacking) 
   * [Redefine existing operators](./Advanced-Customization-and-Hacking#redefine-existing-operators)
-  * [Add your own operators](./Advanced-Customization-and-Hacking#add-your-own-operators)
+  * [Add your own simple operators](./Advanced-Customization-and-Hacking#add-your-own-simple-operators)
+  * [Add a complex operator or change the parsing process](./Advanced-Customization-and-Hacking#add-a-complex-operator-or-change-the-parsing-process)
 * [Todo List](./ExpressionEvaluator-Todo-List) 
