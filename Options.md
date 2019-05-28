@@ -1,4 +1,5 @@
-ExpressionEvaluator has a set of options that can modify the way the evaluator works. Here is the list :
+ExpressionEvaluator has a set of options that can modify the way the evaluator works.  
+Here is the list :
 
 # OptionCaseSensitiveEvaluationActive
 
