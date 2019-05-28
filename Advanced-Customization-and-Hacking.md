@@ -137,7 +137,7 @@ Results :
 3
 ```
 
-#Add a complex operator or change the parsing process
+# Add a complex operator or change the parsing process
 
 **Inherits ExpressionEvaluator to implement some parsing methods and add them to the `ParsingMethods` List**
 ```C#
