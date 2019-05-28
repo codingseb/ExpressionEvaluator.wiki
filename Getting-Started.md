@@ -93,6 +93,9 @@ contains
 List("Test", "Hello", "Bye", "How are you?").Find(t => t.Length < 4)
 Bye
 
+new List<string>(){ "Test", "Hello", "Bye", "How are you?" }.Find(t => t.Length < 4);
+Bye
+
 Enumerable.Range(1,4).Cast().Sum(x =>(int)x)
 10
 

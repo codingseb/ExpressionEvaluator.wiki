@@ -11,6 +11,8 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
   - [ ] Types : multiple operands vs Single operands (Maybe start with only 2 operands operators)
   - [ ] Take care of operators precedences (priorities)
 - [ ] Add generic types in `VariableEvaluationEventArg` and `FunctionEvaluationEventArg` for on the fly evaluations (A list of types when using `<>`)
+- [ ] On the fly static methods and/or property
+- [ ] Better onthe fly events priorities management with other evaluations (By adding 2 Pre events See [#35](../issues/35))
 - [ ] On the fly parsing (event with current expression,ref parsing position and the stack)
 ### More C# like things support
 - [ ] Manage Tuples
@@ -21,6 +23,7 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
 - [ ] Manage `params` methods args
 - [ ] Subscribe to event
 - [ ] Manage `switch case`
+- [ ] Add an optional `var` keyword for variables init. (Better for copy paste with C# code)
 ### Optimization and/or doing things better
 - [ ] Speed up evaluations
   - [ ] Caching things and consider using expression tree or other intermediate format. ([See](https://github.com/codingseb/ExpressionEvaluator/commit/9c4f2c610b8f194eccb543a3f9415883742a0153#r33166390))
@@ -29,9 +32,9 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
   - [ ] Option for caching type resolution
   - [ ] Manage object creation faster (Actually use Activator.CreateInstance very flexible but very slow) 
 - [ ] Better variables management
-  - [ ] Typed variables or optionally use `var` keyword
-  - [ ] declare struct and valuetypes without new keyword
-  - [ ] variables scoped to blocks
+  - [ ] Typed variables
+  - [ ] Declare struct and valuetypes without new keyword
+  - [ ] Scope variables to code blocks
 - [ ] Find a way to manage extentions methods without the need to declaring the static type and withoutbeeing too slow
 - [ ] Line and (position) in script exceptions
 - [ ] More self explained exceptions
