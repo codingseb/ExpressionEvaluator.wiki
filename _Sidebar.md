@@ -21,6 +21,7 @@
   * [Block the access of a some type](./C%23-Types-Management#block-the-access-of-a-some-type)
   * [Inline namespaces](./C%23-Types-Management#inline-namespaces)
 * [ExpandoObject](./ExpandoObject)
+  * [Anonymous Objects](./ExpandoObject#anonymous-objects)
 * [Code Comments Management](./code-comments-management)
 * [Advanced Customization and Hacking](./Advanced-Customization-and-Hacking) 
   * [Redefine existing operators](./Advanced-Customization-and-Hacking#redefine-existing-operators)
