@@ -27,6 +27,8 @@
   * [Redefine existing operators](./Advanced-Customization-and-Hacking#redefine-existing-operators)
   * [Add your own simple operators](./Advanced-Customization-and-Hacking#add-your-own-simple-operators)
   * [Add a complex operator or change the parsing process](./Advanced-Customization-and-Hacking#add-a-complex-operator-or-change-the-parsing-process)
+* [Caching](./Caching)
+  * [CacheTypesResolutions](./Caching#CacheTypesResolutions)
 * [Options](./Options)
   * [CultureInfoForNumberParsing](./Options#CultureInfoForNumberParsing) 
   * [OptionCaseSensitiveEvaluationActive](./Options#OptionCaseSensitiveEvaluationActive) 
