@@ -51,3 +51,17 @@ obj.Add = (x, y) =>
 return obj.Add(3, 4);
 // "The result is : 7"
 ```
+# Anonymous Objects
+
+And from version 1.3.7.0 ExpandoObject can be created as anonymous objects:
+```C#
+obj = new {
+    Text = "Hello",
+    IntValue = 8,
+    Add = (x, y) =>
+    {
+        text = "The result is : ";
+        return text + (x+y).ToString();
+    }
+};
+```
