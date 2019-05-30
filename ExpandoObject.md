@@ -53,7 +53,7 @@ return obj.Add(3, 4);
 ```
 # Anonymous Objects
 
-And from version 1.3.7.0 ExpandoObject can be created as anonymous objects:
+And from version 1.3.7 ExpandoObject can be created as anonymous objects:
 ```C#
 obj = new {
     Text = "Hello",
