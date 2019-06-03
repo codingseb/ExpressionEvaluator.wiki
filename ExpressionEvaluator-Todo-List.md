@@ -25,7 +25,7 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
 - [ ] More self explained exceptions
 ### Other
 - [ ] Return a `Func<>` or an `Action<>`
-- [ ] Validate code before evaluate
+- [ ] Validate code before evaluate (Hard to do without evaluating things)
 
 ***
 
