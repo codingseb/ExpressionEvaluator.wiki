@@ -15,7 +15,7 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
 ### Optimization and/or doing things better
 - [ ] Speed up evaluations
   - [ ] Caching things and consider using expression tree or other intermediate format. ([See](https://github.com/codingseb/ExpressionEvaluator/commit/9c4f2c610b8f194eccb543a3f9415883742a0153#r33166390))
-  - [ ] Caching Properties delegates
+  - [ ] Caching Properties delegates (Do not improve perfs significantly)
 - [ ] Better variables management
   - [ ] Typed variables
   - [ ] Declare struct and valuetypes without new keyword
