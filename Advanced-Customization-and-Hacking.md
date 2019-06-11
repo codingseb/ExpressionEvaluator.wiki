@@ -12,6 +12,8 @@ This section show some of these hacks.
 # Redefine existing operators
 *For left only, right only and 2 operands operators. (For more advanced stuff look how to [redefine parsing process](#add-complex-operator-or-change-the-parsing-process))*  
 
+The following example show how to replace the C# logical operators `&&` and `||` by the corresponding literals operators `and` and `or`:
+
 **Inherits ExpressionEvaluator**
 ```C#
 
@@ -66,11 +68,15 @@ true || true
 throw an exception
 ```
 
-*Remark : Some operators need to be parsed an other way and are not in `operatorsDictionary` so they can't be redifined this way.  
+*Remark : Some operators need to be parsed an other way and are not in `operatorsDictionary` so they can't be redefined this way.  
 No exaustive examples `condition ? expIfTrue : expIfFalse`, `(Type)variableToCast` or `nullVariable ?? other variable`*
 
 # Add your own simple operators
-*For left only, right only and 2 operands operators. (For more advanced stuff look how to [redefine parsing process](#add-complex-operator-or-change-the-parsing-process))*  
+*For left only, right only and 2 operands operators. (For more advanced stuff look how to [redefine parsing process](#add-complex-operator-or-change-the-parsing-process))* 
+
+The following example show how to add 2 new operators :
+* A `#` operator to apply after a numerical value that elevate to the power of  minus itself.
+* A `love` operator that do a binary or (`|`) of 2 values and and a 1 binary left shift `<<`
 
 **Inherits ExpressionOperator to define new operators**
 ```C#
@@ -138,6 +144,10 @@ Results :
 ```
 
 # Add a complex operator or change the parsing process
+
+The following example show how to add 2 new complex operators (or syntax) :
+* A ternary operator that do a `string.Replace` like `input ° replace @ replacement`
+* A syntax to declare inline `DateTime` objects like `#year-month-day` -> `2019-08-15`
 
 **Inherits ExpressionEvaluator to implement some parsing methods and add them to the `ParsingMethods` List**
 ```C#
