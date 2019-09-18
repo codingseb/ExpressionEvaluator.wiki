@@ -12,6 +12,7 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
 - [ ] Manage `params` methods args
 - [ ] Subscribe to event
 - [ ] Manage `switch case`
+- [ ] Generic types inference
 ### Optimization and/or doing things better
 - [ ] Speed up evaluations
   - [ ] Caching things and consider using expression tree or other intermediate format. ([See](https://github.com/codingseb/ExpressionEvaluator/commit/9c4f2c610b8f194eccb543a3f9415883742a0153#r33166390))
