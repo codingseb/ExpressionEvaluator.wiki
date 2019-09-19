@@ -12,7 +12,6 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
 - [ ] Manage `params` methods args
 - [ ] Subscribe to event
 - [ ] Manage `switch case`
-- [ ] Generic types inference
 ### Optimization and/or doing things better
 - [ ] Speed up evaluations
   - [ ] Caching things and consider using expression tree or other intermediate format. ([See](https://github.com/codingseb/ExpressionEvaluator/commit/9c4f2c610b8f194eccb543a3f9415883742a0153#r33166390))
@@ -31,6 +30,7 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
 ***
 
 ### Done
+- [x] ~~Generic types inference (Optimistic way to inferate. Only looking backward for generics in the stack)~~
 - [x] ~~Add an optional `var` keyword for variables init. (Better for copy paste with C# code)~~
 - [x] ~~Manage structs assignation~~
 - [x] ~~Option to force integer eval as double~~
