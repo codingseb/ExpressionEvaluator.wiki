@@ -31,7 +31,7 @@ abs(-1) + SIN(3 * pi) - cOS(2 * pI)
 **Type** : `Boolean`  
 **Default value** : `false`
 
-**When true** :
+**When true** 
 All numbers without decimal evaluations will be done as double : 
 
 *Example* : 
@@ -520,4 +520,30 @@ Generate an exception
 x = 1;
 y = 2;
 x+y;
+```
+
+# OptionScriptNeedSemicolonAtTheEndOfLastExpression
+**Type** : `Boolean`  
+**Default value** : `true`
+
+**When true** :
+The last expression of a script must end with a semicolon [;]
+
+*Example* : 
+```c#
+x = 1;
+y = 2;
+// Generate an ExpressionEvaluatorSyntaxErrorException -> "A [;] character is missing."
+x+y
+```
+
+**When false** :
+The last expression of a script don't need to end with a semicolon [;]
+
+*Example* : 
+```c#
+x = 1;
+y = 2;
+// return 3"
+x+y
 ```
