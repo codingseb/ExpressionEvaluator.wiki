@@ -547,3 +547,5 @@ y = 2;
 // return 3"
 x+y
 ```
+
+*Available from version 1.4.3.0*
