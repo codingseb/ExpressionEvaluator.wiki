@@ -242,3 +242,38 @@ If needed this fonctionality can be disabled with :
 ```
 evaluator.OptionFluidPrefixingActive = false;
 ```
+
+# Declare and init variables in scripts  
+
+In scripts you can declare and use variables. 
+These variables are injected in the `evaluator.Variables` dictionnary.  
+  
+The way to declare a variable from a script has evolved according of the version of ExpressionEvaluator you use.  
+
+An assignation of a variable that do not exists create it from the script. (Can contains any type)  
+Before version 1.4.0.0 of ExpressionEvaluator it was the only way to declare a variable.  
+From version 1.4.0.0 you can optionally use the keyword "var". (Can contains any type)  
+From version 1.4.3.0 you can declare strongly typed variable. (It limit the type that can contain a variable)
+or optionnaly use the keyword "dynamic".
+
+```C#
+// Only supported from version 1.4.3.0
+int x = 2;
+string text = "hello";
+
+for(int i = 0; i < 10; i++)
+...
+
+// If you have an older version. Write this instead :
+x = 2;
+text = "hello";
+
+for(i = 0; i < 10; i++)
+...
+
+// From version 1.4.0.0 you can write
+var x = 2;
+var text = "hello";
+
+for(var i = 0; i < 10; i++)
+```

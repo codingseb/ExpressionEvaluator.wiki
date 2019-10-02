@@ -54,4 +54,5 @@
   * [OptionIndexingAssignationActive](./Options#OptionIndexingAssignationActive) 
   * [OptionScriptEvaluateFunctionActive](./Options#OptionScriptEvaluateFunctionActive) 
   * [OptionOnNoReturnKeywordFoundInScriptAction](./Options#OptionOnNoReturnKeywordFoundInScriptAction) 
+  * [OptionScriptNeedSemicolonAtTheEndOfLastExpression](./Options#OptionScriptNeedSemicolonAtTheEndOfLastExpression) 
 * [Todo List](./ExpressionEvaluator-Todo-List)
