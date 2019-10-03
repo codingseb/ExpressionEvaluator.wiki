@@ -17,7 +17,6 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
   - [ ] Caching things and consider using expression tree or other intermediate format. ([See](https://github.com/codingseb/ExpressionEvaluator/commit/9c4f2c610b8f194eccb543a3f9415883742a0153#r33166390))
   - [ ] ~~Caching Properties delegates (Do not improve perfs significantly)~~
 - [ ] Better variables management
-  - [ ] Typed variables
   - [ ] Declare struct and valuetypes without new keyword
   - [ ] Scope variables to code blocks
 - [ ] Find a way to manage extensions methods without the need to declaring the static type and without beeing too slow
@@ -33,6 +32,7 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
 ***
 
 ### Done
+- [x] ~~Typed variables~~
 - [x] ~~Generic types inference (Optimistic way to inferate. Only looking backward for generics in the stack)~~
 - [x] ~~Add an optional `var` keyword for variables init. (Better for copy paste with C# code)~~
 - [x] ~~Manage structs assignation~~
