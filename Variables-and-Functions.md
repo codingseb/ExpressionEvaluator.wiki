@@ -260,6 +260,7 @@ or optionnaly use the keyword "dynamic".
 // Only supported from version 1.4.3.0
 int x = 2;
 string text = "hello";
+List<string> myList = new List<string>();
 
 for(int i = 0; i < 10; i++)
 ...
@@ -267,13 +268,15 @@ for(int i = 0; i < 10; i++)
 // If you have an older version. Write this instead :
 x = 2;
 text = "hello";
+myList = new List<string>();
 
 for(i = 0; i < 10; i++)
 ...
 
-// From version 1.4.0.0 you can write
+// From version 1.4.0.0 you can also write
 var x = 2;
 var text = "hello";
+var myList = new List<string>();
 
 for(var i = 0; i < 10; i++)
 ```
