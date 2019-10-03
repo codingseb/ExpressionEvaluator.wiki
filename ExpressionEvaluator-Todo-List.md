@@ -32,7 +32,7 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
 ***
 
 ### Done
-- [x] ~~Typed variables (In version 1.4.3.0 See [Declare and init variables in scripts](./Variables-and-Functions#custom-variables)~~
+- [x] ~~Typed variables (In version 1.4.3.0 See [Declare and init variables in scripts](./Variables-and-Functions#declare-and-init-variables-in-scripts)~~
 - [x] ~~Generic types inference (Optimistic way to inferate. Only looking backward for generics in the stack)~~
 - [x] ~~Add an optional `var` keyword for variables init. (Better for copy paste with C# code)~~
 - [x] ~~Manage structs assignation~~
