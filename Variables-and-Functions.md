@@ -292,7 +292,7 @@ Here is a small easy snippet of code to call between your calls of `evaluator.Sc
 evaluator.Variables
          .ToList()
          .FindAll(kvp => kvp.Value is StronglyTypedVariable)
-         .ForEach(kvp => LastVariables.Remove(kvp.Key));
+         .ForEach(kvp => evaluator.Variables.Remove(kvp.Key));
 ```
 
 
