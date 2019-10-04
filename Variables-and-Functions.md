@@ -246,7 +246,6 @@ evaluator.OptionFluidPrefixingActive = false;
 # Declare and init variables in scripts  
 
 In scripts you can declare and use variables. 
-These variables are injected in the `evaluator.Variables` dictionnary.  
   
 The way to declare a variable from a script has evolved according of the version of ExpressionEvaluator you use.  
 
@@ -280,3 +279,20 @@ var myList = new List<string>();
 
 for(var i = 0; i < 10; i++)
 ```
+
+__Remark__
+All variables are injected in the `evaluator.Variables` dictionnary.
+For strongly typed variable you can only define on time a variable with a specific name.
+__Warning__ if you use the same evaluator instance multiple times to call `evaluator.ScriptEvaluate(script);`
+with a script that declare strongly typed variables you will have an exception the second time.
+
+Here is a small easy snippet of code to call between your calls of `evaluator.ScriptEvaluate(script);` to manage this specific case :
+```C#
+// This code remove all strongly typed variables of the Variable dictionnary.
+evaluator.Variables
+         .ToList()
+         .FindAll(kvp => kvp.Value is StronglyTypedVariable)
+         .ForEach(kvp => LastVariables.Remove(kvp.Key));
+```
+
+
