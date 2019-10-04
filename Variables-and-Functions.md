@@ -281,9 +281,9 @@ for(var i = 0; i < 10; i++)
 ```
 
 __Remark__
-All variables are injected in the `evaluator.Variables` dictionnary.
-For strongly typed variable you can only define on time a variable with a specific name.
-__Warning__ if you use the same evaluator instance multiple times to call `evaluator.ScriptEvaluate(script);`
+All variables are injected in the `evaluator.Variables` dictionnary.  
+For strongly typed variable you can only define on time a variable with a specific name.  
+_Warning_ if you use the same evaluator instance multiple times to call `evaluator.ScriptEvaluate(script);`
 with a script that declare strongly typed variables you will have an exception the second time.
 
 Here is a small easy snippet of code to call between your calls of `evaluator.ScriptEvaluate(script);` to manage this specific case :
