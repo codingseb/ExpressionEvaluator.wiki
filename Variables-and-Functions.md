@@ -103,13 +103,13 @@ The following functions are internally defined. (Most of these are [System.Math 
 *Remark : The old if function ([NCalc style](https://github.com/pitermarx/NCalc-Edge/wiki/Functions)) has been removed. This to avoid conflicts with the new if, else if, else keywords in script mode. To do something similar on a expression level use the conditional operator [( ? : )](./Operators-and-Keywords#standard-operators) instead.*
 
 # On the fly variables and functions evaluation
-In addition to custom variables, you can add variables and/or functions with on the fly evaluation.
-4 C# events are provided for that are fired when variables or functions are not found as standard ones in evaluation time.
+In addition to custom variables, you can add variables and/or functions "_on the fly_" during evaluation.  
+To do so, 4 C# events are provided. They are fired at evaluation time.
 
 **2 events are fired before all evaluations of variables, fields, properties and functions and methods.**
 **These two events can be canceled so no further evaluations are done. They are always fired**
 
-**2 events are fired after all evaluation of variables, fields, properties and functions and methods.**
+**2 events are fired after all "_standard_" evaluation of variables, fields, properties and functions and methods.**
 **These two events are only fired if no others evaluations succeed.**
 **It avoid conflicts but it has also some performance drawback**
 
