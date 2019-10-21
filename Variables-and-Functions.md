@@ -249,11 +249,11 @@ In scripts you can declare and use variables.
   
 The way to declare a variable from a script has evolved according of the version of ExpressionEvaluator you use.  
 
-An assignation of a variable that do not exists create it from the script. (Can contains any type)  
+An assignation of a variable that do not exists create it automatically. (Can contains any type)  
 Before version 1.4.0.0 of ExpressionEvaluator it was the only way to declare a variable.  
 From version 1.4.0.0 you can optionally use the keyword "var". (Can contains any type)  
 From version 1.4.3.0 you can declare strongly typed variable. (It limit the type that can contain a variable)
-or optionnaly use the keyword "dynamic".
+or optionally use the keyword "dynamic".
 
 ```C#
 // Only supported from version 1.4.3.0
@@ -265,6 +265,7 @@ for(int i = 0; i < 10; i++)
 ...
 
 // If you have an older version. Write this instead :
+// Still available (for old script compatibility)
 x = 2;
 text = "hello";
 myList = new List<string>();
@@ -273,13 +274,13 @@ for(i = 0; i < 10; i++)
 ...
 
 // From version 1.4.0.0 you can also write
+// Still available (for old script compatibility)
 var x = 2;
 var text = "hello";
 var myList = new List<string>();
 
 for(var i = 0; i < 10; i++)
 ```
-
 __Remark__  
 All variables are injected in the `evaluator.Variables` dictionnary.  
 For strongly typed variable you can only define one time a variable with a specific name.  
