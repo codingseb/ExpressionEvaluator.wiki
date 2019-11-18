@@ -56,7 +56,7 @@ Here is a list of which operators are supported in ExpressionEvaluator or not
 |Conditional|[t ? x : y](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/conditional-operator)|Supported|
 |Lambda|[=>](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-operator)|Supported|
 
-*If you are not totally happy with these operators. There are also advanced ways to [add, remove](./Advanced-Customization-and-Hacking#add-your-own-operators) or [redefine]((./Advanced-Customization-and-Hacking#redefine-existing-operators)) operators*
+*If you are not totally happy with these operators. There are also advanced ways to [add, remove](./Advanced-Customization-and-Hacking#add-your-own-operators) or [redefine](./Advanced-Customization-and-Hacking#redefine-existing-operators) operators*
 
 # Assignation operators
 
