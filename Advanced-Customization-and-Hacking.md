@@ -10,7 +10,7 @@ This section show some of these hacks.
 *Also be aware that these stuff will be more sensitive to future versions changes of ExpressionEvaluator than the other parts of this wiki*
 
 # Redefine existing operators
-*For left only, right only and 2 operands operators. (For more advanced stuff look how to [redefine parsing process](#add-complex-operator-or-change-the-parsing-process))*  
+*For left only, right only and 2 operands operators. (For more advanced stuff look how to [redefine parsing process](#add-a-complex-operator-or-change-the-parsing-process))*  
 
 The following example show how to replace the C# logical operators `&&` and `||` by the corresponding literals operators `and` and `or`:
 
@@ -72,7 +72,7 @@ throw an exception
 No exaustive examples `condition ? expIfTrue : expIfFalse`, `(Type)variableToCast` or `nullVariable ?? other variable`*
 
 # Add your own simple operators
-*For left only, right only and 2 operands operators. (For more advanced stuff look how to [redefine parsing process](#add-complex-operator-or-change-the-parsing-process))* 
+*For left only, right only and 2 operands operators. (For more advanced stuff look how to [redefine parsing process](#add-a-complex-operator-or-change-the-parsing-process))* 
 
 The following example show how to add 2 new operators :
 * A `#` operator to apply after a numerical value that elevate to the power of  minus itself.
