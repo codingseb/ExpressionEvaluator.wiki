@@ -23,15 +23,15 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
 - [ ] Line and (position) in script exceptions
 - [ ] More self explained exceptions
 ### Other
-- [ ] Manage `List<>.ForEach`
-- [ ] Create `Func<>` or `Action<>` (needed for `List<>.ForEach`)
-- [ ] Transform an internal lambda to `Action<>` or `Func<>` when needed (To allow writing `List<>.ForEach(x => {})`)
+- [ ] Create `Func<>` or `Action<>`
 - [ ] Return a `Func<>` or an `Action<>`
 - [ ] Validate code before evaluate (Hard to do without evaluating things)
 
 ***
 
 ### Done
+- [x] ~~Manage `List<>.ForEach`~~
+- [x] ~~Transform an internal lambda to `Action<>` or `Func<>` when needed (To allow writing `List<>.ForEach(x => {})`)~~
 - [x] ~~Typed variables (In version 1.4.3.0 See [Declare and init variables in scripts](./Variables-and-Functions#declare-and-init-variables-in-scripts)~~
 - [x] ~~Generic types inference (Optimistic way to inferate. Only looking backward for generics in the stack)~~
 - [x] ~~Add an optional `var` keyword for variables init. (Better for copy paste with C# code)~~
