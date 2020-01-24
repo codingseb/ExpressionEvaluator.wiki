@@ -244,7 +244,7 @@ x.AddExtended()
 Test extended
 ```
 
-*Remark : ExpressionEvaluator do not find extension methods by itself because depending on the size of your assembly it can be a very slow.
+*Remark : ExpressionEvaluator do not find extension methods by itself because depending on the size of your assembly it can be very slow.
 But if you want, you can use the following code snippet one time somewhere in an "init" place in your code*
 
 ```C#
