@@ -244,8 +244,9 @@ x.AddExtended()
 Test extended
 ```
 
-*Remark : ExpressionEvaluator do not find extension methods by itself because depending on the size of your assembly it can be very slow.
-But if you want, you can use the following code snippet one time somewhere in an "init" place in your code*
+**Remark :**  
+ExpressionEvaluator do not find extension methods by itself because depending on the size of your assembly it can be very slow.
+But if you want, you can use the following code snippet one time somewhere in an "init" place in your code
 
 ```C#
 using System.Collections.Generic;
@@ -270,7 +271,8 @@ foreach(Assembly assembly in AppDomain.CurrentDomain.GetAssemblies())
 }
 ```
 
-*Remark : By default the `StaticTypesForExtensionsMethods` List contains `typeof(Enumerable)` to allow a bunch of Linq stuff*
+**Remark :**  
+By default the `StaticTypesForExtensionsMethods` List contains `typeof(Enumerable)` to allow a bunch of Linq stuff
 
 # Go fluid with a simple methods prefixing convention
 When using single expression evaluation.
