@@ -270,7 +270,7 @@ foreach(Assembly assembly in AppDomain.CurrentDomain.GetAssemblies())
 }
 ```
 
-*Remark : By default the ´StaticTypesForExtensionsMethods´ List contains ´typeof(Enumerable)´ to allow a bunch of Linq stuff*
+*Remark : By default the `StaticTypesForExtensionsMethods` List contains `typeof(Enumerable)` to allow a bunch of Linq stuff*
 
 # Go fluid with a simple methods prefixing convention
 When using single expression evaluation.
