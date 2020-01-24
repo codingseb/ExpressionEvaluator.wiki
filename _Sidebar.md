@@ -10,6 +10,7 @@
   * [Custom variables](./Variables-and-Functions#custom-variables)
   * [Standard functions](./Variables-and-Functions#standard-functions)
   * [On the fly variables and functions evaluation](./Variables-and-Functions#on-the-fly-variables-and-functions-evaluation)
+  * [Extension methods](./Variables-and-Functions#extension-methods)
   * [Fluid Prefixing](./Variables-and-Functions#go-fluid-with-a-simple-methods-prefixing-convention)
   * [Declare and init variables in scripts](./Variables-and-Functions#declare-and-init-variables-in-scripts)
 * [Operators and Keywords](./Operators-and-Keywords)
