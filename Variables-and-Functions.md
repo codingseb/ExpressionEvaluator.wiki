@@ -216,6 +216,61 @@ System.Collections.Generic
 GenericAssembly<string>
 mscorlib
 ```
+# Extension methods
+To use extension methods ExpressionEvaluator need to know which classes implements extension methods.
+It can be done like this :
+
+```C#
+public static class StringExtendedMethods
+{
+	public static string AddExtended(this string str)
+	{
+		return str + " extended";
+	}
+}
+
+// ...
+
+ExpressionEvaluator evaluator = new ExpressionEvaluator(new Dictionary<string, object>()
+{
+	{ "x", "Test" }
+});
+
+evaluator.StaticTypesForExtensionsMethods.Add(typeof(StringExtendedMethods));
+```
+
+```
+x.AddExtended()
+Test extended
+```
+
+*Remark : ExpressionEvaluator do not find extension methods by itself because depending on the size of your assembly it can be a very slow.
+But if you want, you can use the following code snippet one time somewhere in an "init" place in your code*
+
+```C#
+using System.Collections.Generic;
+using System.Linq;
+using System.Reflection;
+using System.Runtime.CompilerServices;
+// ...
+foreach(Assembly assembly in AppDomain.CurrentDomain.GetAssemblies())
+{
+	foreach(Type type in assembly.GetTypes())
+	{
+		if(type.IsSealed
+			&& !type.IsGenericType
+			&& !type.IsNested
+			&& type.GetMethods(BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic)
+				.ToList()
+				.Any(method => method.IsDefined(typeof(ExtensionAttribute), false)))
+		{
+			evaluator.StaticTypesForExtensionsMethods.Add(type);
+		}
+	}
+}
+```
+
+*Remark : By default the ´StaticTypesForExtensionsMethods´ List contains ´typeof(Enumerable)´ to allow a bunch of Linq stuff*
 
 # Go fluid with a simple methods prefixing convention
 When using single expression evaluation.
