@@ -223,17 +223,17 @@ It can be done like this :
 ```C#
 public static class StringExtendedMethods
 {
-	public static string AddExtended(this string str)
-	{
-		return str + " extended";
-	}
+    public static string AddExtended(this string str)
+    {
+        return str + " extended";
+    }
 }
 
 // ...
 
 ExpressionEvaluator evaluator = new ExpressionEvaluator(new Dictionary<string, object>()
 {
-	{ "x", "Test" }
+    { "x", "Test" }
 });
 
 evaluator.StaticTypesForExtensionsMethods.Add(typeof(StringExtendedMethods));
@@ -255,18 +255,18 @@ using System.Runtime.CompilerServices;
 // ...
 foreach(Assembly assembly in AppDomain.CurrentDomain.GetAssemblies())
 {
-	foreach(Type type in assembly.GetTypes())
-	{
-		if(type.IsSealed
-			&& !type.IsGenericType
-			&& !type.IsNested
-			&& type.GetMethods(BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic)
-				.ToList()
-				.Any(method => method.IsDefined(typeof(ExtensionAttribute), false)))
-		{
-			evaluator.StaticTypesForExtensionsMethods.Add(type);
-		}
-	}
+        foreach(Type type in assembly.GetTypes())
+    {
+        if(type.IsSealed
+            && !type.IsGenericType
+            && !type.IsNested
+            && type.GetMethods(BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic)
+                .ToList()
+                .Any(method => method.IsDefined(typeof(ExtensionAttribute), false)))
+        {
+            evaluator.StaticTypesForExtensionsMethods.Add(type);
+        }
+    }
 }
 ```
 
