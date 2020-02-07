@@ -223,7 +223,7 @@ Calling static methods is forbidden
 string.Format("Hello {0}", name)
 ```
 
-# OptionStaticProperiesGetActive
+# OptionStaticPropertiesGetActive
 **Type** : `Boolean`  
 **Default value** : `true`
 
@@ -267,7 +267,7 @@ Calling instance methods is forbidden.
 myvar.ToString()
 ```
 
-# OptionInstanceProperiesGetActive
+# OptionInstancePropertiesGetActive
 **Type** : `Boolean`  
 **Default value** : `true`
 
