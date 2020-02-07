@@ -15,6 +15,7 @@ Otherwise look to the table of content below or in the panel at the right of eac
 * [Variables and Functions](./Variables-and-Functions)
   * [Standard constants](./Variables-and-Functions#standard-constants-variables)
   * [Custom variables](./Variables-and-Functions#custom-variables)
+  * [Context object](./Variables-and-Functions#context-object)
   * [Standard functions](./Variables-and-Functions#standard-functions)
   * [On the fly variables and functions evaluation](./Variables-and-Functions#on-the-fly-variables-and-functions-evaluation)
   * [Extension methods](./Variables-and-Functions#extension-methods)
