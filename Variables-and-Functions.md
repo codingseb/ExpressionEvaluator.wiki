@@ -60,7 +60,7 @@ Hello John !!!
 {null}
 ```
 # Context object
-From version 1.4.6.0, in addition of the `Variables` dictionary, you can now provide a `Context` object from which all public properties, fields and methods are directly available.
+From version 1.4.6.0, in addition of the `Variables` dictionary, you can also provide a `Context` object from which all public properties, fields and methods are directly available.
 
 ```C#
 public class Person
