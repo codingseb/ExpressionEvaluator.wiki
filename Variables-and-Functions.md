@@ -59,6 +59,37 @@ SayHelloTo("John")
 Hello John !!!
 {null}
 ```
+# Context object
+From version 1.4.6.0, in addition of the `Variables` dictionary, you can now provide a `Context` object from which all public properties, fields and methods are directly available.
+
+```C#
+public class Person
+{
+    public string name;
+    public string LastName { get; set; }
+
+    public int APersonMethod()
+    {
+        return 10;
+    }
+}
+
+// ...
+
+ExpressionEvaluator evaluator = new ExpressionEvaluator();
+evaluator.Context = new Person()
+{
+    name = "John",
+    LastName = "Smith"
+};
+```
+```
+name + " " + LastName
+John Smith
+
+APersonMethod() + 10
+20
+```
 
 # Standard functions
 The following functions are internally defined. (Most of these are [System.Math Methods](https://msdn.microsoft.com/en-us/library/system.math(v=vs.110).aspx) directly accessible)
