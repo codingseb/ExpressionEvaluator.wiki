@@ -30,6 +30,7 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
 ***
 
 ### Done
+- [x] ~~Add a `Context` object in addition to `Variables` Dictionary to allow direct access to it's methods, fields and properties~~
 - [x] ~~Manage `List<>.ForEach`~~
 - [x] ~~Transform an internal lambda to `Action<>` or `Func<>` when needed (To allow writing `List<>.ForEach(x => {})`)~~
 - [x] ~~Typed variables (In version 1.4.3.0 See [Declare and init variables in scripts](./Variables-and-Functions#declare-and-init-variables-in-scripts)~~
