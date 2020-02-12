@@ -58,4 +58,5 @@
   * [OptionScriptEvaluateFunctionActive](./Options#OptionScriptEvaluateFunctionActive) 
   * [OptionOnNoReturnKeywordFoundInScriptAction](./Options#OptionOnNoReturnKeywordFoundInScriptAction) 
   * [OptionScriptNeedSemicolonAtTheEndOfLastExpression](./Options#OptionScriptNeedSemicolonAtTheEndOfLastExpression) 
+  * [OptionAllowNonPublicMembersAccess](./Options#OptionAllowNonPublicMembersAccess)
 * [Todo List](./ExpressionEvaluator-Todo-List)
