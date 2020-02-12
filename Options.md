@@ -549,3 +549,20 @@ x+y
 ```
 
 *Available from version 1.4.3.0*
+
+# OptionAllowNonPublicMembersAccess 
+**Type** : `Boolean`  
+**Default value** : `false`
+
+**When true** :
+Allow to get or set values on private and protected members and call private and protected method.
+It works on all given `Variables` an on the `Context` object.
+It works also on all static members and methods.
+
+**When false** :
+Only allow access on public members and methods
+
+**Warning** : 
+This break the encapsulation principle so use it only if you know what you do.
+
+*Available from version 1.4.7.0*
