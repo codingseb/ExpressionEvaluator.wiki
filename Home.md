@@ -65,4 +65,5 @@ Otherwise look to the table of content below or in the panel at the right of eac
   * [OptionScriptEvaluateFunctionActive](./Options#OptionScriptEvaluateFunctionActive) 
   * [OptionOnNoReturnKeywordFoundInScriptAction](./Options#OptionOnNoReturnKeywordFoundInScriptAction) 
   * [OptionScriptNeedSemicolonAtTheEndOfLastExpression](./Options#OptionScriptNeedSemicolonAtTheEndOfLastExpression) 
+  * [OptionAllowNonPublicMembersAccess](./Options#OptionAllowNonPublicMembersAccess)
 * [Todo List](./ExpressionEvaluator-Todo-List) 
