@@ -68,30 +68,33 @@ From version 1.4.6.0, in addition of the `Variables` dictionary, you can also pr
 ```C#
 public class Person
 {
-    public string name;
-    public string LastName { get; set; }
+	public string name;
+	public string LastName { get; set; }
+	public DateTime BirthDate { get; set; }
 
-    public int APersonMethod()
-    {
-        return 10;
-    }
+	public int GetTheAgeIfTodayIs(DateTime date)
+	{
+		var age = date.Year - BirthDate.Year;
+		if (BirthDate.Date > date.AddYears(-age)) age--;
+		return age;
+	}
 }
 
 // ...
 
-ExpressionEvaluator evaluator = new ExpressionEvaluator();
 evaluator.Context = new Person()
 {
     name = "John",
-    LastName = "Smith"
+    LastName = "Smith",
+    BirthDate = new DateTime(1985, 09, 11)
 };
 ```
 ```
 name + " " + LastName
 John Smith
 
-APersonMethod() + 10
-20
+GetTheAgeIfTodayIs(new DateTime(2020, 2, 14))
+34
 ```
 
 # Standard functions
