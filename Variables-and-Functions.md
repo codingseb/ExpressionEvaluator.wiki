@@ -188,7 +188,7 @@ private static void Evaluator_PreEvaluateFunction(object sender, FunctionPreEval
     }
 }
 
-private void Evaluator_EvaluateVariable(object sender, VariableEvaluationEventArg e)
+private static void Evaluator_EvaluateVariable(object sender, VariableEvaluationEventArg e)
 {
     if(e.Name.ToLower().Equals("myvar2"))
     {
@@ -205,7 +205,7 @@ private void Evaluator_EvaluateVariable(object sender, VariableEvaluationEventAr
     }
 }
 
-private void Evaluator_EvaluateFunction(object sender, FunctionEvaluationEventArg e)
+private static void Evaluator_EvaluateFunction(object sender, FunctionEvaluationEventArg e)
 {
     if(e.Name.ToLower().Equals("sayhello") && e.Args.Count == 1)
     {
