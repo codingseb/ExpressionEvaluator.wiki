@@ -18,10 +18,10 @@ Examples :
 ExpressionEvaluator evaluator = new ExpressionEvaluator();
 evaluator.Variables = new Dictionary<string, object>()
 {
-  { "x", 2,5 },
+  { "x", 2.5 },
   { "y", -3.6 },
   { "myVar", "Hello World" },
-  { "myArray", new object[] { 3.5, "Test", false },
+  { "myArray", new object[] { 3.5, "Test", false } },
 };
 ```
 ```
