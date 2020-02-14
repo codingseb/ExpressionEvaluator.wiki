@@ -259,6 +259,7 @@ mscorlib
 To use extension methods ExpressionEvaluator need to know which classes implements extension methods.
 It can be done like this :
 
+*[Live example here](https://dotnetfiddle.net/hWvb76)*
 ```C#
 public static class StringExtendedMethods
 {
