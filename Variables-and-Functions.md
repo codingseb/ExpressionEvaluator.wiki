@@ -153,6 +153,8 @@ To do so, 4 C# events are provided. They are fired at evaluation time.
 *Before version 1.4.0.0 it had only 2 events (EvaluateVariable and EvaluateFunction) evaluated before but not cancelable*
 
 *Remark : Can be use to define or redefine on object instances methods or properties*
+
+*[Live example here](https://dotnetfiddle.net/HV0NlY)*
 ```C#
 ExpressionEvaluator evaluator = new ExpressionEvaluator();
 // always evaluated before other var and func evaluations 
