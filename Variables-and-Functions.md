@@ -12,7 +12,7 @@
 
 You can define your own variables
 
-Examples : 
+Examples :  
 [See following examples live here](https://dotnetfiddle.net/yMKjr1)
 ```C#
 ExpressionEvaluator evaluator = new ExpressionEvaluator();
