@@ -22,7 +22,7 @@ Console.WriteLine(expression);
 Console.WriteLine(evaluator.Evaluate(expression));
 ```
 Results with some expressions :  
-[See following examples live here](https://dotnetfiddle.net/LiqyDn)
+*[Live examples here](https://dotnetfiddle.net/LiqyDn)*
 ```
 1+1
 2
