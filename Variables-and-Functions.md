@@ -13,7 +13,7 @@
 You can define your own variables
 
 Examples :  
-[See following examples live here](https://dotnetfiddle.net/yMKjr1)
+*[Live examples here](https://dotnetfiddle.net/yMKjr1)*
 ```C#
 ExpressionEvaluator evaluator = new ExpressionEvaluator();
 evaluator.Variables = new Dictionary<string, object>()
