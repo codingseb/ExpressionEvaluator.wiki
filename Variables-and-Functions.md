@@ -93,8 +93,8 @@ evaluator.Context = new Person()
 name + " " + LastName
 John Smith
 
-GetTheAgeIfTodayIs(new DateTime(2020, 2, 14))
-34
+GetTheAgeIfTodayIs(new DateTime(2016, 5, 14))
+30
 ```
 
 # Standard functions
