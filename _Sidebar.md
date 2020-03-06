@@ -8,6 +8,7 @@
 * [Variables and Functions](./Variables-and-Functions)
   * [Standard constants](./Variables-and-Functions#standard-constants-variables)
   * [Custom variables](./Variables-and-Functions#custom-variables)
+    * [SubExpression variable](./Variables-and-Functions#subexpression-variable)
   * [Context object](./Variables-and-Functions#context-object)
   * [Standard functions](./Variables-and-Functions#standard-functions)
   * [On the fly variables and functions evaluation](./Variables-and-Functions#on-the-fly-variables-and-functions-evaluation)
