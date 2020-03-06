@@ -71,6 +71,7 @@ evaluator.Variables["a"] = 1;
 evaluator.Variables["b"] = 2;
 evaluator.Variables["c"] = new SubExpression("a+b");
 evaluator.Variables["d"] = new SubExpression("c+3");
+evaluator.Variables["e"] = "c+3";
 ```
 
 ```
@@ -88,6 +89,9 @@ d
 
 d-a
 5
+
+e
+c+3
 ```
 
 # Context object
