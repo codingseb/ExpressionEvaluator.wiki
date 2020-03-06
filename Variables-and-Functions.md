@@ -61,7 +61,7 @@ Hello John !!!
 {null}
 ```
 ## SubExpression variable
-From version 1.4.9.0 you can put `SubExpression` variables that are evaluate as an expression when they are met.
+From version 1.4.9.0 you can set`SubExpression` variables that are evaluate as an expression when they are met.
 
 ```c#
 ExpressionEvaluator evaluator = new ExpressionEvaluator();
