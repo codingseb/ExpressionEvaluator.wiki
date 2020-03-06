@@ -60,6 +60,35 @@ SayHelloTo("John")
 Hello John !!!
 {null}
 ```
+## SubExpression variable
+From version 1.4.9.0 you can put `SubExpression` variables that are evaluate as an expression when they are met.
+
+```c#
+ExpressionEvaluator evaluator = new ExpressionEvaluator();
+
+evaluator.Variables["a"] = 1;
+evaluator.Variables["b"] = 2;
+evaluator.Variables["c"] = new SubExpression("a+b");
+evaluator.Variables["d"] = new SubExpression("c+3");
+```
+
+```
+a
+1
+
+b
+2
+
+c
+3
+
+d
+6
+
+d-a
+5
+```
+
 # Context object
 From version 1.4.6.0, in addition of the `Variables` dictionary, you can also provide a `Context` object from which all public properties, fields and methods are directly available.
 
