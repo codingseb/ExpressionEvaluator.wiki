@@ -153,6 +153,8 @@ The following example show how to add 2 new complex operators (or syntax) :
 * A ternary operator that do a `string.Replace` like `input ° replace @ replacement`
 * A syntax to declare inline `DateTime` objects like `#year-month-day` -> `2019-08-15`
 
+*[Live example here](https://dotnetfiddle.net/I698qA)*
+
 **Inherits ExpressionEvaluator to implement some parsing methods and add them to the `ParsingMethods` List**
 ```C#
 public class XExpressionEvaluator : ExpressionEvaluator
