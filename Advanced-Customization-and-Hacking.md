@@ -14,6 +14,8 @@ This section show some of these hacks.
 
 The following example show how to replace the C# logical operators `&&` and `||` by the corresponding literals operators `and` and `or`:
 
+*[Live example here](https://dotnetfiddle.net/5I8Xyz)*
+
 **Inherits ExpressionEvaluator**
 ```C#
 
