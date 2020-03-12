@@ -80,6 +80,8 @@ The following example show how to add 2 new operators :
 * A `#` operator to apply after a numerical value that elevate to the power of  minus itself.
 * A `love` operator that do a binary or (`|`) of 2 values and and a 1 binary left shift `<<`
 
+*[Live example here](https://dotnetfiddle.net/k5t45B)*
+
 **Inherits ExpressionOperator to define new operators**
 ```C#
 public class XExpressionOperator : ExpressionOperator
