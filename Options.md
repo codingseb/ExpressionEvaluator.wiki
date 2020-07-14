@@ -162,7 +162,7 @@ Disable this functionality. So only the namespaces declared in `evaluator.Namesp
 **Default value** : `true`
 
 **When true** :
-Allow to create objects with the standard [`new()` function](./Variables-and-Functions#standard-functions) : 
+Allow to create objects with the [`new()` function](./Variables-and-Functions#standard-functions) : 
 
 *Example* : 
 ```c#
