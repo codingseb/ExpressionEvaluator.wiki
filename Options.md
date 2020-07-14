@@ -32,7 +32,7 @@ abs(-1) + SIN(3 * pi) - cOS(2 * pI)
 **Default value** : `false`
 
 **When true** 
-All numbers without decimal evaluations will be done as double : 
+All numbers without decimal or suffixes are evaluated as double : 
 
 *Example* : 
 ```c#
@@ -41,7 +41,7 @@ All numbers without decimal evaluations will be done as double :
 ```
 
 **When false** :
-Integers values without decimal and suffixes will be evaluate as int as in C# : 
+Integers values without decimal or suffixes are evaluated as int as in C# : 
 
 *Example* : 
 ```c#
