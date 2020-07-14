@@ -558,7 +558,7 @@ x+y
 
 **When true** :
 Allow to get or set values on private and protected members and call private and protected methods.
-It works on all given `Variables` an on the `Context` object.
+It works on all given `Variables` and on the `Context` object.
 It works also on all static members and methods.
 
 **When false** :
