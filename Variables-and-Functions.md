@@ -354,6 +354,7 @@ There are cases where we need to use void methods in a fluid syntax manner.
 
 You only need to prefix the method name with "Fluid" or "Fluent"
 
+*[Live example here](https://dotnetfiddle.net/YNi2PY)*
 ```C#
 // Example Add on List
 List("hello", "bye").FluidAdd("test").Count
@@ -368,9 +369,10 @@ BYE
 List("hello", "bye").Select(x => x.ToUpper()).ToList().FluentAdd("test")[2]
 test
 
-new List<string>(){"Hello", "Test"}.FluidForEach(t => Console.WriteLine(t)).Count
-Hello
-Test
+List("hello", "bye").Select(x => x.ToUpper()).ToList().FluentAdd("test").FluidForEach(t => Console.WriteLine(t)).Count
+HELLO
+BYE
+test
 2
 ```
 If needed this fonctionality can be disabled with :
