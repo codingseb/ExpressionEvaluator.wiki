@@ -85,6 +85,7 @@ Here is the list of available assignation operator
 |[^=](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/xor-assignment-operator)|Supported|
 |[<<=](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/left-shift-assignment-operator)|Supported|
 |[>>=](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/right-shift-assignment-operator)|Supported|
+|[??=](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/null-coalescing-operator)|Supported (From version 1.4.17.0)|
 
 _An assignation of a variable that do not exists create it from the script.
 See [Declare and init variables in scripts](./Variables-and-Functions#declare-and-init-variables-in-scripts)_
