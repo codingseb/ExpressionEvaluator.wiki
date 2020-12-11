@@ -373,7 +373,7 @@ List("hello", "bye").Select(x => x.ToUpper()).ToList().FluentAdd("test").FluidFo
 HELLO
 BYE
 test
-2
+3
 ```
 If needed this fonctionality can be disabled with :
 
