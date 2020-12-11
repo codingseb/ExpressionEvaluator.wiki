@@ -367,6 +367,11 @@ BYE
 
 List("hello", "bye").Select(x => x.ToUpper()).ToList().FluentAdd("test")[2]
 test
+
+new List<string>(){"Hello", "Test"}.FluidForEach(t => Console.WriteLine(t)).Count
+Hello
+Test
+2
 ```
 If needed this fonctionality can be disabled with :
 
