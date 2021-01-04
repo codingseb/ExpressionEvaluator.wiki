@@ -18,10 +18,11 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
   - [ ] ~~Caching Properties delegates (Do not improve perfs significantly)~~
 - [ ] Better variables management
   - [ ] Declare struct and valuetypes without new keyword
-  - [ ] Scope variables to code blocks
+  - [ ] Scope variables to code blocks (add an option for retrocompatibility)
 - [ ] Find a way to manage extensions methods without the need to declaring the static type and without beeing too slow
 - [ ] Line and (position) in script exceptions
 - [ ] More self explained exceptions
+- [ ] Add standard syntax for method declaration (for now see issue [#72 Declare methods in scripts](https://github.com/codingseb/ExpressionEvaluator/issues/72))
 ### Other
 - [ ] Create `Func<>` or `Action<>`
 - [ ] Return a `Func<>` or an `Action<>`
