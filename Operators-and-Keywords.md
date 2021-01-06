@@ -101,7 +101,7 @@ Scripts are just a serie of expressions to evaluate separated with a ; character
 
 Currently the following scripts keywords are supported
 
-|Type|Operator|Support|
+|Type|Keyword|Support|
 |---|---|---|
 |Selection|[if](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/if-else)|Supported|
 |Selection|[else if](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/if-else)|Supported|
