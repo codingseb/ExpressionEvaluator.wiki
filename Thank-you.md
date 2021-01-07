@@ -8,6 +8,6 @@ It really motivate me to continue improve it.
 
 So ones again
 
-<img src="https://github.com/codingseb/ExpressionEvaluator/wiki/img/thankyou.jpg" width="400px" />
+<img alt="Thank you very much" src="https://github.com/codingseb/ExpressionEvaluator/wiki/img/thankyou.jpg" width="400px" />
 
 Photo by [Jon Tyson](https://unsplash.com/@jontyson?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText) on [Unsplash](https://unsplash.com/images/events/thank-you?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText)
