@@ -1,0 +1,10 @@
+Thank you sincerely for your interest in ExpressionEvaluator.
+
+I really appreciate your contribution to this project.
+
+Every day I am amazed how this small project I began some years ago.  
+Became used and like by so many people.  
+It really motivate me to continue improve it.
+
+So ones again
+
