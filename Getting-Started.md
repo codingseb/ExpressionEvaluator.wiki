@@ -157,7 +157,7 @@ Console.WriteLine("---------------- Result --------------------");
 Console.WriteLine(evaluator.ScriptEvaluate(script));
 ```
 Results with some scripts :
-
+*[Live examples here](https://dotnetfiddle.net/mIRfh7)*
 ```
 --------------------------------------------
 x = 0;
@@ -263,7 +263,16 @@ Add = (x, y) => x + y;
 return Add(3, 4);
 ---------------- Result --------------------
 7
+--------------------------------------------
+Add = (x, y) => 
+{
+    var result = x + y;
+    return result;
+};
 
+return Add(3, 4);
+---------------- Result --------------------
+7
 ```
 
 To see more scripts examples see scripts uses for tests in sub directories [CodingSeb.ExpressionEvaluator.Tests/Resources](../blob/master/CodingSeb.ExpressionEvaluator.Tests/Resources)
