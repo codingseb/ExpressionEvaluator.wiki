@@ -15,6 +15,7 @@
   * [Extension methods](./Variables-and-Functions#extension-methods)
   * [Fluid Prefixing](./Variables-and-Functions#go-fluid-with-a-simple-methods-prefixing-convention)
   * [Declare and init variables in scripts](./Variables-and-Functions#declare-and-init-variables-in-scripts)
+  * [Simulate function and methods declaration with lambda and multiline lambda](./Variables-and-Functions#simulate-function-and-methods-declaration-with-lambda-and-multiline-lambda)
 * [Operators and Keywords](./Operators-and-Keywords)
   * [Standard Operators](./Operators-and-Keywords#standard-operators)
   * [Assignation operators](./Operators-and-Keywords#assignation-operators)
