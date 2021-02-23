@@ -456,4 +456,4 @@ SayHelloTo("Joe");
 Hye Joe
 ```
 __Remark__  
-You can also assign a lambda to a [`ExpandoObject`](../ExpandoObject#anonymous-objects) and so call it as it was a method of this `ExpandoObject`.
+You can also assign a lambda to a [`ExpandoObject`](https://github.com/codingseb/ExpressionEvaluator/wiki/ExpandoObject#anonymous-objects) and so call it as it was a method of this `ExpandoObject`.
