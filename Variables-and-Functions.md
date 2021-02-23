@@ -434,4 +434,26 @@ evaluator.Variables
          .ForEach(kvp => evaluator.Variables.Remove(kvp.Key));
 ```
 
+# Simulate function and methods declaration with lambda and multiline lambda
+As lambda can be stored in variable and can be multiline in scripts you can use them to simulate function declaration.
 
+```
+--------------------------------------------
+Add = (x, y) => x+y;
+
+Add(3, 2);
+---------------- Result --------------------
+5
+--------------------------------------------
+SayHelloTo = (name) =>
+{
+    hello = "Hye";
+    return $"{hello} {name}";
+};
+
+SayHelloTo("Joe");
+---------------- Result --------------------
+Hye Joe
+```
+__Remark__  
+You can also assign a lambda to a [`ExpandoObject`](../ExpandoObject#anonymous-objects) and so call it as it was a method of this `ExpandoObject`.
