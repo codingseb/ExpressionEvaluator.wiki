@@ -330,7 +330,7 @@ using System.Runtime.CompilerServices;
 // ...
 foreach(Assembly assembly in AppDomain.CurrentDomain.GetAssemblies())
 {
-        foreach(Type type in assembly.GetTypes())
+    foreach(Type type in assembly.GetTypes())
     {
         if(type.IsSealed
             && !type.IsGenericType
