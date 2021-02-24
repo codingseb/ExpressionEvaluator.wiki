@@ -6,10 +6,6 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
 ### More C# like things support
 - [ ] Manage Tuples
 - [ ] Add `nameof` keyword
-- [ ] Manage `ref` method args
-- [ ] Manage `in` method args
-- [ ] Manage `out` method args
-- [ ] Manage `params` methods args
 - [ ] Subscribe to event
 - [ ] Manage `switch case`
 ### Optimization and/or doing things better
@@ -31,6 +27,10 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
 ***
 
 ### Done
+- [x] ~~Manage `ref` method args (see [#83](../issues/83))~~
+- [x] ~~Manage `in` method args (see [#83](../issues/83))~~
+- [x] ~~Manage `out` method args (see [#83](../issues/83))~~
+- [x] ~~Manage `params` methods args (see [#83](../issues/83))~~
 - [x] ~~Add a `Context` object in addition to `Variables` Dictionary to allow direct access to it's methods, fields and properties~~
 - [x] ~~Manage `List<>.ForEach`~~
 - [x] ~~Transform an internal lambda to `Action<>` or `Func<>` when needed (To allow writing `List<>.ForEach(x => {})`)~~
