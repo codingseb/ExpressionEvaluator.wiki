@@ -15,7 +15,6 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
 - [ ] Better variables management
   - [ ] Declare struct and valuetypes without new keyword
   - [ ] Scope variables to code blocks (add an option for retrocompatibility)
-- [ ] Find a way to manage extensions methods without the need to declaring the static type and without beeing too slow
 - [ ] Line and (position) in script exceptions
 - [ ] More self explained exceptions
 - [ ] Add standard syntax for method declaration (for now see issue [#72 Declare methods in scripts](https://github.com/codingseb/ExpressionEvaluator/issues/72))
@@ -89,3 +88,6 @@ Here is just a small list of ideas and todo stuff (maybe some will never be done
 - [x] ~~On the fly static methods and/or property~~
 - [x] ~~Better onthe fly events priorities management with other evaluations (By adding 2 Pre events See [#35](../issues/35))~~
 - [x] ~~On the fly parsing (event with current expression,ref parsing position and the stack)~~
+
+**Will not (or can not) be done for now**
+- [ ] ~~Find a way to manage extensions methods without the need to declaring the static type and without beeing too slow~~ (snippet to add all extensions class provided [here](https://github.com/codingseb/ExpressionEvaluator/wiki/Variables-and-Functions#extension-methods))
