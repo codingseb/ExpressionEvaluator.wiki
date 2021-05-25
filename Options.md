@@ -1,3 +1,7 @@
+**At version 1.5.0.0 "Options" part has been deeply rewrited (options moved and renamed)**  
+**On this page you find the documentation for the last versions of ExpressionEvaluator  
+If you have a version older than 1.5.0.0 you will find the [old documentation here](./Old-Options-v-1-4)**
+
 ExpressionEvaluator has a set of options that can modify the way the evaluator works.  
 Here is the list :
 
