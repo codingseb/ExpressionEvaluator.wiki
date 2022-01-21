@@ -26,6 +26,47 @@ The code evaluation is case insensitive :
 abs(-1) + SIN(3 * pi) - cOS(2 * pI)
 ```
 
+# OptionVariablesPersistenceCustomComparer
+
+**Type** : `Boolean`  
+**Default value** : `false`
+
+**When true** :
+`evaluator.Variables` dictionary is kept as given so variables are persist outside of the evaluator and the comparer for keys can be defined by the user
+
+*Example* : 
+```c#
+var persist = new Dictionary<string,object>()
+{
+    {"x", 1}
+};
+
+evaluator.Variables = persist;
+
+evaluator.Evaluate("x = 2");
+
+// This will print : 2
+Console.WriteLine(persist["x"]);
+```
+
+**When false** :
+`evaluator.Variables` dictionary references are copied internally to follow [OptionCaseSensitiveEvaluationActive](#optioncasesensitiveevaluationactive) with an internal protected comparer for keys
+
+*Example* : 
+```c#
+var persist = new Dictionary<string,object>()
+{
+    {"x", 1}
+};
+
+evaluator.Variables = persist;
+
+evaluator.Evaluate("x = 2");
+
+// This will print : 1
+Console.WriteLine(persist["x"]);
+```
+
 # OptionForceIntegerNumbersEvaluationsAsDoubleByDefault
 
 **Type** : `Boolean`  
