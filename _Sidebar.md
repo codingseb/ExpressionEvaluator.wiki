@@ -37,6 +37,7 @@
 * [Options](./Options)
   * [CultureInfoForNumberParsing](./Options#CultureInfoForNumberParsing) 
   * [OptionCaseSensitiveEvaluationActive](./Options#OptionCaseSensitiveEvaluationActive) 
+  * [OptionVariablesPersistenceCustomComparer](./Options#OptionVariablesPersistenceCustomComparer) 
   * [OptionFluidPrefixingActive](./Options#OptionFluidPrefixingActive) 
   * [OptionForceIntegerNumbersEvaluationsAsDoubleByDefault](./Options#OptionForceIntegerNumbersEvaluationsAsDoubleByDefault)
   * [OptionNumberParsingDecimalSeparator](./Options#OptionNumberParsingDecimalSeparator) 
