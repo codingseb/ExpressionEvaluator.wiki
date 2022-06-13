@@ -161,6 +161,52 @@ Allow to change the separator of Object and collections Initialization between {
 **Type** : `Boolean`  
 **Default value** : `true`
 
+**When `true`**
+Allow the use of any inline namespace that is available in memory
+
+**When `false`**
+The use of inline namespaces is forbidden
+
+*Replaced by [OptionInlineNamespacesEvaluationRule](OptionInlineNamespacesEvaluationRule) in version 1.4.38.0*
+
+# OptionInlineNamespacesEvaluationRule
+**Type** : `InlineNamespacesEvaluationRule` (`enum`)  
+**Default value** : `AllowAll`
+
+**When `AllowAll`**  
+Allow the use of any inline namespace that is available in memory
+
+**When `AllowOnlyInlineNamespacesList`**  
+Allow only the use of inline namespace defined in the list `InlineNamespacesList` (`List<string>`)
+*Example* : 
+```c#
+evaluator.OptionInlineNamespacesEvaluationRule = InlineNamespacesEvaluationRule.AllowOnlyInlineNamespacesList;
+evaluator.InlineNamespacesList = new List<string>() { "System.Text.RegularExpressions" };  
+  
+// Works return a Regex
+evaluator.Evaluate("new System.Text.RegularExpressions.Regex(\"[A-Z]\\d+\"));
+// Will throw an exception because the namespace System.Diagnostics is not define in InlineNamespacesList 
+evaluator.Evaluate("System.Diagnostics.Process.Start(\"mspaint\")");
+```
+
+**When `BlockOnlyInlineNamespacesList`**  
+Allow the use of any inline namespace that is available in memory that is not defined in `InlineNamespacesList` (`List<string>`)
+*Example* : 
+```c#
+evaluator.OptionInlineNamespacesEvaluationRule = InlineNamespacesEvaluationRule.BlockOnlyInlineNamespacesList;
+evaluator.InlineNamespacesList = new List<string>() { "System.Text.RegularExpressions" };  
+  
+// Will throw an exception because the namespace System.Text.RegularExpressions is define in InlineNamespacesList and so is blocked
+evaluator.Evaluate("new System.Text.RegularExpressions.Regex(\"[A-Z]\\d+\"));
+// Works will launch the application MsPaint
+evaluator.Evaluate("System.Diagnostics.Process.Start(\"mspaint\")");
+```
+
+**When `BlockAll`**
+The use of inline namespaces is forbidden
+
+*Available from version 1.4.38.0 (For older version see [OptionInlineNamespacesEvaluationActive](#OptionInlineNamespacesEvaluationActive) )*
+
 # OptionFluidPrefixingActive
 
 **Type** : `Boolean`  
