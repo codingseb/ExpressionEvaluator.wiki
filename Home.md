@@ -53,7 +53,7 @@ Otherwise look to the table of content below or in the panel at the right of eac
   * [OptionNumberParsingThousandSeparator](./Options#OptionNumberParsingThousandSeparator) 
   * [OptionFunctionArgumentsSeparator](./Options#OptionFunctionArgumentsSeparator) 
   * [OptionInitializersSeparator](./Options#OptionInitializersSeparator) 
-  * [OptionInlineNamespacesEvaluationActive](./Options#OptionInlineNamespacesEvaluationActive) 
+  * [OptionInlineNamespacesEvaluationRule](./Options#OptionInlineNamespacesEvaluationRule) 
   * [OptionNewFunctionEvaluationActive](./Options#OptionNewFunctionEvaluationActive) 
   * [OptionNewKeywordEvaluationActive](./Options#OptionNewKeywordEvaluationActive) 
   * [OptionStaticMethodsCallActive](./Options#OptionStaticMethodsCallActive) 
