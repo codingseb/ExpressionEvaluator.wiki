@@ -44,7 +44,7 @@
   * [OptionNumberParsingThousandSeparator](./Options#OptionNumberParsingThousandSeparator) 
   * [OptionFunctionArgumentsSeparator](./Options#OptionFunctionArgumentsSeparator) 
   * [OptionInitializersSeparator](./Options#OptionInitializersSeparator) 
-  * [OptionInlineNamespacesEvaluationActive](./Options#OptionInlineNamespacesEvaluationActive) 
+  * [OptionInlineNamespacesEvaluationRule](./Options#OptionInlineNamespacesEvaluationRule) 
   * [OptionNewFunctionEvaluationActive](./Options#OptionNewFunctionEvaluationActive) 
   * [OptionNewKeywordEvaluationActive](./Options#OptionNewKeywordEvaluationActive) 
   * [OptionStaticMethodsCallActive](./Options#OptionStaticMethodsCallActive) 
