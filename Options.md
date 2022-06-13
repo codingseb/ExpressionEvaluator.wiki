@@ -184,7 +184,7 @@ evaluator.OptionInlineNamespacesEvaluationRule = InlineNamespacesEvaluationRule.
 evaluator.InlineNamespacesList = new List<string>() { "System.Text.RegularExpressions" };  
   
 // Works return a Regex
-evaluator.Evaluate("new System.Text.RegularExpressions.Regex(\"[A-Z]\\d+\"));
+evaluator.Evaluate("new System.Text.RegularExpressions.Regex(\"[A-Z]\\d+\")");
 // Will throw an exception because the namespace System.Diagnostics is not define in InlineNamespacesList 
 evaluator.Evaluate("System.Diagnostics.Process.Start(\"mspaint\")");
 ```
@@ -197,7 +197,7 @@ evaluator.OptionInlineNamespacesEvaluationRule = InlineNamespacesEvaluationRule.
 evaluator.InlineNamespacesList = new List<string>() { "System.Text.RegularExpressions" };  
   
 // Will throw an exception because the namespace System.Text.RegularExpressions is define in InlineNamespacesList and so is blocked
-evaluator.Evaluate("new System.Text.RegularExpressions.Regex(\"[A-Z]\\d+\"));
+evaluator.Evaluate("new System.Text.RegularExpressions.Regex(\"[A-Z]\\d+\")");
 // Works will launch the application MsPaint
 evaluator.Evaluate("System.Diagnostics.Process.Start(\"mspaint\")");
 ```
