@@ -162,10 +162,10 @@ Allow to change the separator of Object and collections Initialization between {
 **Default value** : `true`
 
 **When `true`**
-Allow the use of any inline namespace that is available in memory
+Allow the use of any [inline namespace](C%23-Types-Management#inline-namespaces) that is available in memory
 
 **When `false`**
-The use of inline namespaces is forbidden
+The use of [inline namespace](C%23-Types-Management#inline-namespaces) is forbidden
 
 *Replaced by [OptionInlineNamespacesEvaluationRule](OptionInlineNamespacesEvaluationRule) in version 1.4.38.0*
 
