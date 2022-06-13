@@ -174,10 +174,10 @@ The use of [inline namespace](C%23-Types-Management#inline-namespaces) is forbid
 **Default value** : `AllowAll`
 
 **When `AllowAll`**  
-Allow the use of any inline namespace that is available in memory
+Allow the use of any [inline namespace](C%23-Types-Management#inline-namespaces) that is available in memory
 
 **When `AllowOnlyInlineNamespacesList`**  
-Allow only the use of inline namespace defined in the list `InlineNamespacesList` (`List<string>`)
+Allow only the use of [inline namespace](C%23-Types-Management#inline-namespaces) defined in the list `InlineNamespacesList` (`List<string>`)
 *Example* : 
 ```c#
 evaluator.OptionInlineNamespacesEvaluationRule = InlineNamespacesEvaluationRule.AllowOnlyInlineNamespacesList;
@@ -190,7 +190,7 @@ evaluator.Evaluate("System.Diagnostics.Process.Start(\"mspaint\")");
 ```
 
 **When `BlockOnlyInlineNamespacesList`**  
-Allow the use of any inline namespace that is available in memory that is not defined in `InlineNamespacesList` (`List<string>`)
+Allow the use of any [inline namespace](C%23-Types-Management#inline-namespaces) that is available in memory that is not defined in `InlineNamespacesList` (`List<string>`)
 *Example* : 
 ```c#
 evaluator.OptionInlineNamespacesEvaluationRule = InlineNamespacesEvaluationRule.BlockOnlyInlineNamespacesList;
@@ -203,7 +203,7 @@ evaluator.Evaluate("System.Diagnostics.Process.Start(\"mspaint\")");
 ```
 
 **When `BlockAll`**
-The use of inline namespaces is forbidden
+The use of [inline namespace](C%23-Types-Management#inline-namespaces) is forbidden
 
 *Available from version 1.4.38.0 (For older version see [OptionInlineNamespacesEvaluationActive](#OptionInlineNamespacesEvaluationActive) )*
 
